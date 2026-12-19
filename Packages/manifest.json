@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
     "com.unity.2d.animation": "17.0.4",
     "com.unity.2d.aseprite": "7.0.2",
     "com.unity.2d.physics": "1.2.0",
@@ -9,6 +10,7 @@
     "com.unity.2d.tilemap": "1.0.0",
     "com.unity.2d.tilemap.extras": "10.0.2",
     "com.unity.2d.tooling": "5.0.2",
+    "com.unity.addressables": "4.2.0",
     "com.unity.ai.assistant": "2.23.0-pre.2",
     "com.unity.ai.inference": "2.6.1",
     "com.unity.ai.navigation": "2.0.17",
