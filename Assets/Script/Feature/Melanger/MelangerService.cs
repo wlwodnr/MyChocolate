@@ -4,7 +4,12 @@ namespace MyChocolate
 {
     public sealed class MelangerService
     {
-        public MelangerViewModel ViewModel { get; } = new MelangerViewModel(new MelangerModel());
+        public MelangerViewModel ViewModel { get; }
+
+        public MelangerService(MelangerViewModel viewModel)
+        {
+            ViewModel = viewModel;
+        }
 
         /// <summary>준비 상태에서 시작하거나 가동과 일시 정지를 전환한다.</summary>
         public void ToggleGrinding()

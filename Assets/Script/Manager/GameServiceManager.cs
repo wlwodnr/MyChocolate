@@ -1,0 +1,25 @@
+using MyChocolate;
+
+// 여러 화면에서 함께 사용하는 기능별 Service를 만들고 보관한다.
+// Service는 Awake에서 준비되므로 다른 오브젝트는 Start부터 사용한다.
+public class GameServiceManager : SingletonBase<GameServiceManager>
+{
+    public MelangerService MelangerService { get; private set; }
+
+    protected override void Awake()
+    {
+        base.Awake();
+        if (Instance != this)
+            return;
+
+        InitMelangerService();
+    }
+
+    private void InitMelangerService()
+    {
+        MelangerModel melangerModel = new MelangerModel();
+        MelangerViewModel melangerViewModel = new MelangerViewModel(melangerModel);
+
+        MelangerService = new MelangerService(melangerViewModel);
+    }
+}

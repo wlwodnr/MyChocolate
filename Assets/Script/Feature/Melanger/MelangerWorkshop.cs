@@ -9,7 +9,7 @@ namespace MyChocolate
     {
         private const string ScenePath = "Assets/Scenes/MelangerDemo.unity";
         private const string WorkshopAddress = "MelangerWorkshop";
-        private readonly MelangerService _service = new MelangerService();
+        private MelangerService _service;
         private ResourceManager _resources;
         private UIManager _screens;
 
@@ -59,6 +59,9 @@ namespace MyChocolate
 
         private void Update()
         {
+            if (_service == null)
+                return;
+
             _service.Grind(Time.deltaTime);
         }
 
@@ -66,12 +69,14 @@ namespace MyChocolate
         {
             _resources = ResourceManager.Instance;
             _screens = UIManager.Instance;
-            if (!_resources || !_screens)
+            GameServiceManager services = GameServiceManager.Instance;
+            if (!_resources || !_screens || !services)
             {
                 Debug.LogError("[MelangerWorkshop] 공용 매니저 연결을 확인하세요.");
                 return;
             }
 
+            _service = services.MelangerService;
             await _screens.OpenMelangerUI(_service);
         }
 
