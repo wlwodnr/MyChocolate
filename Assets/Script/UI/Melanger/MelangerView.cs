@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.ComponentModel;
 using TMPro;
 using UnityEngine;
@@ -14,6 +15,7 @@ namespace MyChocolate
         [SerializeField] private TextMeshProUGUI Text_Speed;
         [SerializeField] private Sprite Sprite_Play;
         [SerializeField] private Sprite Sprite_Pause;
+        [SerializeField] private List<MelangerIngredient> List_Ingredient;
 
         private MelangerService _service;
         private MelangerViewModel _viewModel;
@@ -24,6 +26,10 @@ namespace MyChocolate
             UnBind();
             _service = service;
             _viewModel = service.ViewModel;
+            foreach (MelangerIngredient ingredient in List_Ingredient)
+            {
+                ingredient.Init(service);
+            }
 
             if (isActiveAndEnabled)
             {

@@ -21,9 +21,16 @@ namespace MyChocolate
         [SerializeField] private float _jumpTime = 0.6f;
         [SerializeField] private float _sinkTime = 0.35f;
 
+        private MelangerService _service;
         private ResourceManager _resources;
         private string _iconAddress;
         private Sequence _motion;
+
+        /// <summary>재료가 멜란저에 들어갔을 때 기록할 서비스를 연결한다.</summary>
+        public void Init(MelangerService service)
+        {
+            _service = service;
+        }
 
         private void Start()
         {
@@ -83,7 +90,7 @@ namespace MyChocolate
 
         private void OnClickIngredient()
         {
-            if (_motion != null)
+            if (_service == null || _motion != null)
                 return;
 
             PlayMotion();
@@ -104,7 +111,7 @@ namespace MyChocolate
             _motion.AppendCallback(EnterBowl);
             _motion.Append(flying.DOLocalMoveY(-halfHeight, _sinkTime).SetEase(Ease.OutQuad));
             _motion.OnUpdate(SnapToPixel);
-            _motion.OnComplete(EndMotion);
+            _motion.OnComplete(AddToMelanger);
         }
 
         private void EnterBowl()
@@ -118,6 +125,12 @@ namespace MyChocolate
             position.x = Mathf.Round(position.x / PixelSize) * PixelSize;
             position.y = Mathf.Round(position.y / PixelSize) * PixelSize;
             Image_Flying.transform.localPosition = position;
+        }
+
+        private void AddToMelanger()
+        {
+            EndMotion();
+            _service.AddIngredient(_ingredientId);
         }
 
         private void EndMotion()

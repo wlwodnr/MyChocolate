@@ -3,26 +3,30 @@ using UnityEngine;
 
 namespace MyChocolate
 {
-    // 롤러와 풀 이펙트만 ContentUI에서 갱신해 배경과 조작부의 배치 재계산을 분리한다.
+    // 롤러와 내용물만 ContentUI에서 갱신해 배경과 조작부의 배치 재계산을 분리한다.
     public sealed class MelangerContent : UIBase
     {
         [SerializeField] private Animator Animator_Melanger;
         [SerializeField] private GameObject GameObject_Lamp;
-        [SerializeField] private RectTransform Transform_Shine;
-        private ObjectManager _objects;
-        private GameObject _shinePrefab;
-        private GameObject _shine;
-        private float _shineTime;
-        private bool _isLeft;
+        [SerializeField] private MelangerSurface Surface_Contents;
+        // Pool은 바닥을 채우는 주재료, Bits는 주재료 위에 섞이는 재료의 모습이다.
+        [SerializeField] private MelangerLayer Layer_NibsPool;
+        [SerializeField] private MelangerLayer Layer_ButterPool;
+        [SerializeField] private MelangerLayer Layer_SugarPool;
+        [SerializeField] private MelangerLayer Layer_ButterBits;
+        [SerializeField] private MelangerLayer Layer_SugarBits;
+
+        private const string NibsId = "CacaoNibs";
+        private const string ButterId = "CocoaButter";
+        private const string SugarId = "Sugar";
+
         private MelangerViewModel _viewModel;
 
-        /// <summary>조작부와 동일한 ViewModel을 구독하고 이펙트 풀을 연결한다.</summary>
-        public void Init(MelangerViewModel viewModel, ObjectManager objects, GameObject shinePrefab)
+        /// <summary>조작부와 동일한 ViewModel을 구독한다.</summary>
+        public void Init(MelangerViewModel viewModel)
         {
             UnBind();
             _viewModel = viewModel;
-            _objects = objects;
-            _shinePrefab = shinePrefab;
             if (isActiveAndEnabled)
             {
                 Bind();
@@ -42,8 +46,6 @@ namespace MyChocolate
         private void OnDisable()
         {
             UnBind();
-            ReturnShine();
-            _shineTime = 0f;
         }
 
         private void Bind()
@@ -61,6 +63,12 @@ namespace MyChocolate
 
         private void OnPropertyChanged(object sender, PropertyChangedEventArgs args)
         {
+            if (args.PropertyName == nameof(MelangerViewModel.Ingredients))
+            {
+                UpdateIngredients();
+                return;
+            }
+
             UpdateView();
         }
 
@@ -69,50 +77,36 @@ namespace MyChocolate
             bool running = _viewModel.State == MelangerState.Running;
             Animator_Melanger.SetGrindingMotion(_viewModel.State, _viewModel.Speed);
             GameObject_Lamp.SetActive(running);
-            if (_shine)
-            {
-                _shine.GetComponent<Animator>().speed = _viewModel.Speed;
-            }
-
-            if (!running)
-            {
-                ReturnShine();
-                _shineTime = 0f;
-            }
+            UpdateIngredients();
         }
 
-        private void Update()
+        // 닙스, 버터, 설탕 순서로 먼저 있는 재료가 바닥을 채우고 나머지는 그 위에 섞인다.
+        private void UpdateIngredients()
         {
-            if (_viewModel == null || _viewModel.State != MelangerState.Running || !_shinePrefab || !_objects)
-                return;
+            MixedIngredient nibs = _viewModel.GetIngredient(NibsId);
+            MixedIngredient butter = _viewModel.GetIngredient(ButterId);
+            MixedIngredient sugar = _viewModel.GetIngredient(SugarId);
+            bool hasNibs = nibs != null;
+            bool hasButter = butter != null;
 
-            _shineTime += Time.deltaTime * _viewModel.Speed;
-            if (_shine && _shineTime >= 0.64f)
-            {
-                ReturnShine();
-            }
-
-            if (_shineTime < 1.2f)
-                return;
-
-            _shineTime = 0f;
-            _isLeft = !_isLeft;
-            _shine = _objects.Spawn(_shinePrefab, Transform_Shine.position, Quaternion.identity, Transform_Shine);
-            if (!_shine)
-                return;
-
-            // 도트 한 칸이 4 단위이므로 반짝임이 멜란저와 같은 격자에 놓이는 좌표를 사용한다.
-            _shine.transform.localPosition = new Vector3(_isLeft ? -118f : 110f, _isLeft ? 58f : 94f, 0f);
-            _shine.GetComponent<Animator>().speed = _viewModel.Speed;
+            Surface_Contents.ShowAmount(_viewModel.TotalAmount);
+            UpdateLayer(Layer_NibsPool, nibs, true);
+            UpdateLayer(Layer_ButterPool, butter, !hasNibs);
+            UpdateLayer(Layer_SugarPool, sugar, !hasNibs && !hasButter);
+            UpdateLayer(Layer_ButterBits, butter, hasNibs);
+            UpdateLayer(Layer_SugarBits, sugar, hasNibs || hasButter);
         }
 
-        private void ReturnShine()
+        private void UpdateLayer(MelangerLayer layer, MixedIngredient ingredient, bool isVisible)
         {
-            if (_shine && _objects)
+            if (ingredient == null || !isVisible)
             {
-                _objects.Despawn(_shine);
+                layer.Hide();
+                return;
             }
-            _shine = null;
+
+            float time = Mathf.Repeat(Animator_Melanger.GetCurrentAnimatorStateInfo(0).normalizedTime, 1f);
+            layer.Show(ingredient.Stage, time, Animator_Melanger.speed);
         }
     }
 }
