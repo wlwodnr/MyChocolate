@@ -1,11 +1,12 @@
-﻿using UnityEngine;
+﻿using TMPro;
+using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
 
 public class UIButton : MonoBehaviour
 {
     [SerializeField] private Button Button_Base;
-    [SerializeField] private Text Text_Base;
+    [SerializeField] private TextMeshProUGUI Text_Base;
     [SerializeField] private Image Image_Base;
     [SerializeField] private Image Image_Select;
     [SerializeField] private bool _toggleSelectionOnClick = true;
