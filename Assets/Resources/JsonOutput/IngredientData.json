@@ -2,81 +2,97 @@
     {
         "Id": "CacaoPod",
         "Name": "카카오 열매",
-        "IconAddress": "Ingredient/CacaoPod"
+        "IconAddress": "Ingredient/CacaoPod",
+        "GrindTime": 5
     },
     {
         "Id": "CacaoPodCut",
         "Name": "자른 카카오",
-        "IconAddress": "Ingredient/CacaoPodCut"
+        "IconAddress": "Ingredient/CacaoPodCut",
+        "GrindTime": 5
     },
     {
         "Id": "CacaoBeans",
         "Name": "카카오빈",
-        "IconAddress": "Ingredient/CacaoBeans"
+        "IconAddress": "Ingredient/CacaoBeans",
+        "GrindTime": 5
     },
     {
         "Id": "CacaoNibs",
         "Name": "카카오닙스",
-        "IconAddress": "Ingredient/CacaoNibs"
+        "IconAddress": "Ingredient/CacaoNibs",
+        "GrindTime": 5
     },
     {
         "Id": "CocoaMass",
         "Name": "카카오매스",
-        "IconAddress": "Ingredient/CocoaMass"
+        "IconAddress": "Ingredient/CocoaMass",
+        "GrindTime": 5
     },
     {
         "Id": "CocoaButter",
         "Name": "카카오버터",
-        "IconAddress": "Ingredient/CocoaButter"
+        "IconAddress": "Ingredient/CocoaButter",
+        "GrindTime": 5
     },
     {
         "Id": "CocoaPowder",
         "Name": "코코아 파우더",
-        "IconAddress": "Ingredient/CocoaPowder"
+        "IconAddress": "Ingredient/CocoaPowder",
+        "GrindTime": 5
     },
     {
         "Id": "Sugar",
         "Name": "설탕",
-        "IconAddress": "Ingredient/Sugar"
+        "IconAddress": "Ingredient/Sugar",
+        "GrindTime": 5
     },
     {
         "Id": "Milk",
         "Name": "우유",
-        "IconAddress": "Ingredient/Milk"
+        "IconAddress": "Ingredient/Milk",
+        "GrindTime": 5
     },
     {
         "Id": "MilkPowder",
         "Name": "분유",
-        "IconAddress": "Ingredient/MilkPowder"
+        "IconAddress": "Ingredient/MilkPowder",
+        "GrindTime": 5
     },
     {
         "Id": "Vanilla",
         "Name": "바닐라",
-        "IconAddress": "Ingredient/Vanilla"
+        "IconAddress": "Ingredient/Vanilla",
+        "GrindTime": 5
     },
     {
         "Id": "SeaSalt",
         "Name": "천일염",
-        "IconAddress": "Ingredient/SeaSalt"
+        "IconAddress": "Ingredient/SeaSalt",
+        "GrindTime": 5
     },
     {
         "Id": "Hazelnut",
         "Name": "헤이즐넛",
-        "IconAddress": "Ingredient/Hazelnut"
+        "IconAddress": "Ingredient/Hazelnut",
+        "GrindTime": 5
     },
     {
         "Id": "Almond",
         "Name": "아몬드",
-        "IconAddress": "Ingredient/Almond"
+        "IconAddress": "Ingredient/Almond",
+        "GrindTime": 5
     },
     {
         "Id": "Strawberry",
         "Name": "딸기",
-        "IconAddress": "Ingredient/Strawberry"
+        "IconAddress": "Ingredient/Strawberry",
+        "GrindTime": 5
     },
     {
         "Id": "Mint",
         "Name": "민트",
-        "IconAddress": "Ingredient/Mint"
+        "IconAddress": "Ingredient/Mint",
+        "GrindTime": 5
     }
 ]
