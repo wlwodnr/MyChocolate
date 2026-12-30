@@ -30,8 +30,7 @@ public static class UIManagerExtension
 
     // 이전 프로젝트의 PointUI와 순간이동 ID는 이 공방에 없으므로 화면 연결만 이곳에서 담당한다.
     /// <summary>세 캔버스가 같은 상태를 보도록 서비스를 한 번만 연결한다.</summary>
-    public static async UniTask OpenMelangerUI(this UIManager manager, MelangerService service,
-        ObjectManager objects, GameObject shinePrefab)
+    public static async UniTask OpenMelangerUI(this UIManager manager, MelangerService service)
     {
         var token = manager.destroyCancellationToken;
         UIBase background = await manager.OpenUI(UIRootType.BackgroundUI, UIType.MelangerBackground);
@@ -47,7 +46,7 @@ public static class UIManagerExtension
             manager.CloseMelangerUI();
             return;
         }
-        content.Init(service.ViewModel, objects, shinePrefab);
+        content.Init(service.ViewModel);
 
         // 조작 버튼은 기계가 준비된 뒤에 노출한다.
         MelangerView view = await manager.OpenUI(UIRootType.MainUI, UIType.MelangerView) as MelangerView;

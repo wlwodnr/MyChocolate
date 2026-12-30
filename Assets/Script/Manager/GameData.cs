@@ -16,4 +16,5 @@ public class IngredientData : GameDataBase
 {
     public string Name;
     public string IconAddress;
+    public float GrindTime;
 }
