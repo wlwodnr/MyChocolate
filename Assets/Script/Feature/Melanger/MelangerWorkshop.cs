@@ -9,11 +9,8 @@ namespace MyChocolate
     {
         private const string ScenePath = "Assets/Scenes/MelangerDemo.unity";
         private const string WorkshopAddress = "MelangerWorkshop";
-        private const string ShineAddress = "MelangerShine";
         private readonly MelangerService _service = new MelangerService();
-        private GameObject _shinePrefab;
         private ResourceManager _resources;
-        private ObjectManager _objects;
         private UIManager _screens;
 
         // 씬에는 사용자가 연결한 ManagerContainer와 카메라만 둔다.
@@ -60,44 +57,22 @@ namespace MyChocolate
             Init().Forget();
         }
 
+        private void Update()
+        {
+            _service.Grind(Time.deltaTime);
+        }
+
         private async UniTask Init()
         {
-            var token = destroyCancellationToken;
             _resources = ResourceManager.Instance;
-            _objects = ObjectManager.Instance;
             _screens = UIManager.Instance;
-            if (!_resources || !_objects || !_screens)
+            if (!_resources || !_screens)
             {
                 Debug.LogError("[MelangerWorkshop] 공용 매니저 연결을 확인하세요.");
                 return;
             }
 
-            GameObject shine = await _resources.LoadAsset<GameObject>(ShineAddress);
-            if (token.IsCancellationRequested)
-            {
-                if (_resources && shine)
-                {
-                    _resources.Release(ShineAddress);
-                }
-                return;
-            }
-
-            if (!_objects || !_screens)
-            {
-                if (_resources && shine)
-                {
-                    _resources.Release(ShineAddress);
-                }
-                return;
-            }
-
-            _shinePrefab = shine;
-            if (_shinePrefab)
-            {
-                _objects.Prewarm(_shinePrefab, 1);
-            }
-
-            await _screens.OpenMelangerUI(_service, _objects, _shinePrefab);
+            await _screens.OpenMelangerUI(_service);
         }
 
         private void OnDestroy()
@@ -105,16 +80,6 @@ namespace MyChocolate
             if (_screens)
             {
                 _screens.CloseMelangerUI();
-            }
-
-            if (_objects && _shinePrefab)
-            {
-                _objects.ClearPool(_shinePrefab);
-            }
-
-            if (_resources && _shinePrefab)
-            {
-                _resources.Release(ShineAddress);
             }
 
             // ResourceManager.Instantiate가 소유한 Addressables 인스턴스 핸들을 반환한다.

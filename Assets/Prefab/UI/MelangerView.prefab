@@ -202,6 +202,10 @@ MonoBehaviour:
   Text_Speed: {fileID: 8392112987990443626}
   Sprite_Play: {fileID: 21300000, guid: dfd4bdd217f26504d821d0aa3e74ddcf, type: 3}
   Sprite_Pause: {fileID: 21300000, guid: a8d37837aaac52448991851f7a2314be, type: 3}
+  List_Ingredient:
+  - {fileID: 906326318019992474}
+  - {fileID: 5818722111247983529}
+  - {fileID: 6269639110742129797}
 --- !u!1 &1372533914217300310
 GameObject:
   m_ObjectHideFlags: 0
