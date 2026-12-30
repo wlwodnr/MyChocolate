@@ -24,6 +24,7 @@ namespace MyChocolate
             UnBind();
             _service = service;
             _viewModel = service.ViewModel;
+
             if (isActiveAndEnabled)
             {
                 Bind();
