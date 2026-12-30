@@ -15,6 +15,42 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 593c15160438227448d8cb32385268f5
   m_SerializeEntries:
+  - m_GUID: 036f688bd04ef2441a30464b3e5a4518
+    m_Address: Ingredient/CocoaMass
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 1f7c52b6f757c7c4784f4e4a3ec8726d
+    m_Address: Ingredient/CocoaPowder
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 248ca6c3fd59e8241babfffeb568761f
+    m_Address: Ingredient/Vanilla
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 27fe8680625e5004b9f6b30b611e290b
+    m_Address: Ingredient/CacaoPod
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 299493b8822509d42b38baf095377063
+    m_Address: Ingredient/CocoaButter
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 45843daef4375754895d7b68d0f40515
+    m_Address: Ingredient/Strawberry
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 58bf830d95978cb419e1c88aa27f1215
     m_Address: UI/BackgroundUI/MelangerBackground
     m_ReadOnly: 0
@@ -27,14 +63,74 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
-  - m_GUID: a0419e33f7a0988488e9ec67914c5321
-    m_Address: MelangerWorkshop
+  - m_GUID: 5fc73b4b579f5b94f890aa1d1fdbe240
+    m_Address: Ingredient/Sugar
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
   - m_GUID: 70eba8267112c12438c867eefd40f0a7
     m_Address: UI/ContentUI/MelangerContent
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7329580af7abd2847aa8077211c350f3
+    m_Address: Ingredient/Mint
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7fec94e97d38d374aa5e5bffa9a38c74
+    m_Address: Ingredient/MilkPowder
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9d7ec03e4d7edbb43be340eb94de9893
+    m_Address: Ingredient/SeaSalt
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9eda8179adeeb9d4db34d55365f40fc8
+    m_Address: Ingredient/Milk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a0419e33f7a0988488e9ec67914c5321
+    m_Address: MelangerWorkshop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a701d5361f0ca7d40ae3e2876eb245e3
+    m_Address: Ingredient/Almond
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d066017f7e002d6468faed75cf00ddac
+    m_Address: Ingredient/CacaoNibs
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d3651fc17b140114dbdb05b514ebb894
+    m_Address: Ingredient/Hazelnut
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d9c4c23b70a0bd34da8a7b307ad01820
+    m_Address: Ingredient/CacaoPodCut
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f561cea04269da24cbf2443d2f649b76
+    m_Address: Ingredient/CacaoBeans
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
