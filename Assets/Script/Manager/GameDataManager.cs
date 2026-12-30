@@ -3,9 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-public class GameDataManager : MonoBehaviour
+public class GameDataManager : SingletonBase<GameDataManager>
 {
-    public static GameDataManager Instance { get; private set; }
 
     [Serializable]
     private class SerializationWrapper<T>
@@ -14,25 +13,6 @@ public class GameDataManager : MonoBehaviour
     }
 
     private readonly Dictionary<Type, object> _dataList = new Dictionary<Type, object>();
-
-    private void Awake()
-    {
-        if(Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
-        Instance = this;
-        DontDestroyOnLoad(gameObject);
-    }
-
-    private void OnDestroy()
-    {
-        if(Instance == this)
-        {
-            Instance = null;
-        }
-    }
 
     private bool TryLoadJsonData<T>(out Dictionary<string, T> result) where T : GameDataBase
     {

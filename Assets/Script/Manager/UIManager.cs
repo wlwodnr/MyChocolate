@@ -1,226 +1,198 @@
-﻿
-using Cysharp.Threading.Tasks;
-using System;
+﻿using Cysharp.Threading.Tasks;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 
-public class UiManager : MonoBehaviour
+public class UIManager : SingletonBase<UIManager>
 {
-    [SerializeField] private Canvas Canvas_GameCanvas;
+    [SerializeField] private Canvas _canvasBgRoot;
+    [SerializeField] private Canvas _canvasMainRoot;
+    [SerializeField] private Canvas _canvasContentRoot;
+    [SerializeField] private Canvas _canvasPopupRoot;
+    [SerializeField] private Canvas _canvasVeryFrontRoot;
 
-    public static UiManager Instance { get; private set; }
+    private readonly Dictionary<UIType, UIBase> _createdUIList = new Dictionary<UIType, UIBase>();
+    private readonly HashSet<UIType> _openedUIList = new HashSet<UIType>();
+    private readonly Dictionary<UIType, PendingUI> _loadingUIList = new Dictionary<UIType, PendingUI>();
 
-    private readonly Dictionary<Type, UIBase> _createdUiDic = new();
-
-    private readonly Dictionary<Type, UniTaskCompletionSource<UIBase>>
-        _creatingUiDic = new();
-
-    private bool _isDestroyed;
-
-    private void Awake()
+    private sealed class PendingUI
     {
-        if (Instance == null)
-        {
-            Instance = this;
-        }
-        else if (Instance != this)
-        {
-            Destroy(gameObject);
-        }
+        public readonly UniTaskCompletionSource<UIBase> Completion = new UniTaskCompletionSource<UIBase>();
+        public UIRootType Root;
+        public bool ShowOnLoad;
     }
 
-    public async UniTask<T> OpenUi<T>() where T : UIBase
+    /// <summary>처음 호출할 때만 프리팹을 로드한다. isInitialHide는 최초 생성 시에만 적용한다.</summary>
+    public async UniTask<UIBase> OpenUI(UIRootType uiRootType, UIType uiType, bool isInitialHide = false)
     {
-        T ui = await PreloadUi<T>();
-
-        if (_isDestroyed || ui == null)
+        if (!this)
             return null;
 
-        ui.transform.SetAsLastSibling();
-        ui.gameObject.SetActive(true);
-
-        return ui;
-    }
-
-    public async UniTask<T> PreloadUi<T>() where T : UIBase
-    {
-        if (_isDestroyed)
-            return null;
-
-        Type uiType = typeof(T);
-
-        if (_createdUiDic.TryGetValue(uiType, out var createdUi))
+        Transform root = GetRootTransform(uiRootType);
+        if (!root)
         {
-            if (createdUi != null)
-                return createdUi as T;
-
-            _createdUiDic.Remove(uiType);
+            Debug.LogError($"[UIManager] {uiRootType} 캔버스가 연결되지 않았습니다.");
+            return null;
         }
 
-        if (_creatingUiDic.TryGetValue(uiType, out var pending))
-            return (await pending.Task) as T;
+        if (_createdUIList.TryGetValue(uiType, out UIBase created) && created)
+        {
+            if (created.transform.parent != root)
+            {
+                Debug.LogError($"[UIManager] {uiType}은 다른 캔버스에 등록되어 있습니다.");
+                return null;
+            }
 
-        var completion = new UniTaskCompletionSource<UIBase>();
+            // 숨긴 채 생성한 UI를 열린 목록에 넣으면 이후 OpenUI로 다시 표시할 수 없다.
+            if (!isInitialHide)
+            {
+                _openedUIList.Add(uiType);
+                created.gameObject.SetActive(true);
+            }
+            return created;
+        }
 
-        _creatingUiDic.Add(uiType, completion);
+        if (_loadingUIList.TryGetValue(uiType, out PendingUI pending))
+        {
+            if (pending.Root != uiRootType)
+                return null;
 
-        T result = null;
+            if (!isInitialHide)
+            {
+                pending.ShowOnLoad = true;
+            }
+            return await pending.Completion.Task;
+        }
 
+        // 이전 프로젝트는 Resources.Load로 즉시 생성했다. 여기서는 Addressables가 끝날 때까지
+        // 같은 화면의 요청을 공유하고, 로딩 중 CloseUI가 들어오면 열기 요청을 취소한다.
+        pending = new PendingUI
+        {
+            Root = uiRootType,
+            ShowOnLoad = !isInitialHide
+        };
+        _loadingUIList.Add(uiType, pending);
+        UIBase result = null;
         try
         {
-            result = await CreateUi<T>();
+            string address = this.GetUIPath(uiRootType, uiType);
+            if (!ResourceManager.Instance)
+            {
+                Debug.LogError("[UIManager] ResourceManager가 없습니다.");
+                return null;
+            }
 
-            if (result != null && !_isDestroyed)
-                _createdUiDic[uiType] = result;
-        }
-        catch (Exception e)
-        {
-            Debug.LogError(
-                $"[UiManager] {uiType.Name} 생성 실패: {e.Message}");
+            GameObject instance = await ResourceManager.Instance.Instantiate(address, root);
+            if (!instance)
+                return null;
+
+            if (!this || !root)
+            {
+                Addressables.ReleaseInstance(instance);
+                return null;
+            }
+
+            if (!instance.TryGetComponent(out result))
+            {
+                Debug.LogError($"[UIManager] {address} 프리팹 루트에 UIBase가 없습니다.");
+                Addressables.ReleaseInstance(instance);
+                return null;
+            }
+
+            _createdUIList[uiType] = result;
+
+            if (pending.ShowOnLoad)
+            {
+                _openedUIList.Add(uiType);
+            }
+            instance.SetActive(pending.ShowOnLoad);
+            return result;
         }
         finally
         {
-            _creatingUiDic.Remove(uiType);
-            completion.TrySetResult(result);
+            _loadingUIList.Remove(uiType);
+            pending.Completion.TrySetResult(result);
         }
-
-        return result;
     }
 
-    private async UniTask<T> CreateUi<T>() where T : UIBase
+    /// <summary>인스턴스를 캐시에 유지한 채 비활성화한다.</summary>
+    public void CloseUI(UIRootType uiRootType, UIType uiType)
     {
-        string address = typeof(T).Name;
-
-        if (Canvas_GameCanvas == null)
+        if (_loadingUIList.TryGetValue(uiType, out PendingUI pending) && pending.Root == uiRootType)
         {
-            Debug.LogError(
-                "[UiManager] Canvas가 연결되지 않았습니다.");
-
-            return null;
+            pending.ShowOnLoad = false;
         }
 
-        if (ResourceManager.Instance == null)
-        {
-            Debug.LogError(
-                "[UiManager] ResourceManager가 없습니다.");
-
-            return null;
-        }
-
-        GameObject instance = await ResourceManager.Instance
-            .Instantiate(address, Canvas_GameCanvas.transform);
-
-        if (instance == null)
-            return null;
-
-        if (_isDestroyed)
-        {
-            Addressables.ReleaseInstance(instance);
-            return null;
-        }
-
-        if (!instance.TryGetComponent<T>(out var ui))
-        {
-            Debug.LogError(
-                $"[UiManager] {address}에 필요한 컴포넌트가 없습니다.");
-
-            Addressables.ReleaseInstance(instance);
-            return null;
-        }
-
-        instance.SetActive(false);
-
-        return ui;
-    }
-
-    public void CloseUi<T>() where T : UIBase
-    {
-        T ui = GetUi<T>();
-
-        if (ui != null)
-            ui.gameObject.SetActive(false);
-    }
-
-    public T GetUi<T>() where T : UIBase
-    {
-        if (_createdUiDic.TryGetValue(typeof(T), out var ui))
-        {
-            if (ui != null)
-                return ui as T;
-
-            _createdUiDic.Remove(typeof(T));
-        }
-
-        return null;
-    }
-
-    public bool IsCreated<T>() where T : UIBase
-    {
-        return GetUi<T>() != null;
-    }
-
-    public bool IsOpen<T>() where T : UIBase
-    {
-        T ui = GetUi<T>();
-
-        return ui != null && ui.gameObject.activeSelf;
-    }
-
-    public void CloseAllUi()
-    {
-        var snapshot = new List<UIBase>(_createdUiDic.Values);
-
-        foreach (var ui in snapshot)
-        {
-            if (ui != null)
-                ui.gameObject.SetActive(false);
-        }
-    }
-
-    public bool DestroyUi<T>() where T : UIBase
-    {
-        Type uiType = typeof(T);
-
-        if (!_createdUiDic.TryGetValue(uiType, out var ui))
-            return false;
-
-        _createdUiDic.Remove(uiType);
-
-        if (ui != null)
-        {
-            ui.gameObject.SetActive(false);
-            Addressables.ReleaseInstance(ui.gameObject);
-        }
-
-        return true;
-    }
-
-    public void DestroyAllUi()
-    {
-        var snapshot = new List<UIBase>(_createdUiDic.Values);
-
-        _createdUiDic.Clear();
-
-        foreach (var ui in snapshot)
-        {
-            if (ui == null)
-                continue;
-
-            ui.gameObject.SetActive(false);
-            Addressables.ReleaseInstance(ui.gameObject);
-        }
-    }
-
-    private void OnDestroy()
-    {
-        if (Instance != this)
+        UIBase ui = GetOpenUI(uiRootType, uiType);
+        if (!ui)
             return;
 
-        _isDestroyed = true;
-        Instance = null;
+        _openedUIList.Remove(uiType);
+        ui.gameObject.SetActive(false);
+    }
 
-        DestroyAllUi();
+    private Transform GetRootTransform(UIRootType uiRootType)
+    {
+        Canvas root;
+        switch (uiRootType)
+        {
+            case UIRootType.BackgroundUI:
+                root = _canvasBgRoot;
+                break;
+            case UIRootType.MainUI:
+                root = _canvasMainRoot;
+                break;
+            case UIRootType.ContentUI:
+                root = _canvasContentRoot;
+                break;
+            case UIRootType.PopupUI:
+                root = _canvasPopupRoot;
+                break;
+            case UIRootType.VeryFrontUI:
+                root = _canvasVeryFrontRoot;
+                break;
+            default:
+                return null;
+        }
+        return root ? root.transform : null;
+    }
+
+    /// <summary>열린 화면만 조회한다. 조회 중 프리팹을 새로 생성하지 않는다.</summary>
+    public UIBase GetOpenUI(UIRootType uiRootType, UIType uiType)
+    {
+        if (!IsOpenUI(uiType))
+            return null;
+
+        UIBase ui = _createdUIList[uiType];
+        return ui.transform.parent == GetRootTransform(uiRootType) ? ui : null;
+    }
+
+    /// <summary>최초 숨김과 닫힌 캐시를 제외하고 현재 표시 여부를 확인한다.</summary>
+    public bool IsOpenUI(UIType uiType)
+    {
+        if (!_openedUIList.Contains(uiType))
+            return false;
+
+        return _createdUIList.TryGetValue(uiType, out UIBase ui) && ui && ui.gameObject.activeSelf;
+    }
+
+    protected override void OnDestroy()
+    {
+        foreach (PendingUI pending in _loadingUIList.Values)
+        {
+            pending.Completion.TrySetResult(null);
+        }
+        // Addressables.InstantiateAsync로 생성한 인스턴스는 단순 비활성화만으로 해제되지 않는다.
+        foreach (UIBase ui in _createdUIList.Values)
+        {
+            if (ui)
+            {
+                Addressables.ReleaseInstance(ui.gameObject);
+            }
+        }
+        _createdUIList.Clear();
+        _openedUIList.Clear();
+        _loadingUIList.Clear(); 
+        base.OnDestroy();
     }
 }

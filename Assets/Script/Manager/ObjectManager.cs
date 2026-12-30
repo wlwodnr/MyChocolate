@@ -1,23 +1,21 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-public class ObjectManager : MonoBehaviour
+public class ObjectManager : SingletonBase<ObjectManager>
+
 {
-    public static ObjectManager Instance { get; private set; }
 
     private readonly Dictionary<GameObject, Queue<GameObject>> _pools = new();
     private readonly Dictionary<GameObject, GameObject> _active = new();
     private Transform _poolRoot;
 
-    private void Awake()
+    protected override void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(this);
-            return;
-        }
+        base.Awake();
 
-        Instance = this;
+        // 중복 매니저는 프레임 끝에 파괴되므로 풀을 만들기 전에 초기화를 중단한다.
+        if (Instance != this)
+            return;
 
         var root = new GameObject("Object Pool");
         root.SetActive(false);
@@ -176,12 +174,8 @@ public class ObjectManager : MonoBehaviour
         _pools.Clear();
     }
 
-    private void OnDestroy()
+    protected override void OnDestroy()
     {
-        if (Instance != this) return;
-
-        Instance = null;
-
         foreach (var instance in _active.Keys)
             if (instance != null)
                 Destroy(instance);
@@ -191,5 +185,6 @@ public class ObjectManager : MonoBehaviour
 
         if (_poolRoot != null)
             Destroy(_poolRoot.gameObject);
+        base.OnDestroy();
     }
 }

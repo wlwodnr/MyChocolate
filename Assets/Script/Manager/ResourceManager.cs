@@ -6,25 +6,13 @@ using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.AsyncOperations;
 
-public class ResourceManager : MonoBehaviour
+public class ResourceManager : SingletonBase<ResourceManager>
 {
-    public static ResourceManager Instance { get; private set; }
 
     private readonly Dictionary<string, AsyncOperationHandle> _handles = new();
     private readonly Dictionary<string, int> _referenceCounts = new();
     private readonly Dictionary<string, Type> _assetTypes = new();
 
-    private void Awake()
-    {
-        if (Instance == null)
-        {
-            Instance = this;
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
-    }
 
     public async UniTask<T> LoadAsset<T>(string address)
         where T : UnityEngine.Object
