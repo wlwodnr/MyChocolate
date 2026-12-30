@@ -27,6 +27,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: a0419e33f7a0988488e9ec67914c5321
+    m_Address: MelangerWorkshop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 70eba8267112c12438c867eefd40f0a7
     m_Address: UI/ContentUI/MelangerContent
     m_ReadOnly: 0
