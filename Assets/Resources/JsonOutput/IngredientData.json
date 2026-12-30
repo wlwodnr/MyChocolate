@@ -1,0 +1,82 @@
+[
+    {
+        "Id": "CacaoPod",
+        "Name": "카카오 열매",
+        "IconAddress": "Ingredient/CacaoPod"
+    },
+    {
+        "Id": "CacaoPodCut",
+        "Name": "자른 카카오",
+        "IconAddress": "Ingredient/CacaoPodCut"
+    },
+    {
+        "Id": "CacaoBeans",
+        "Name": "카카오빈",
+        "IconAddress": "Ingredient/CacaoBeans"
+    },
+    {
+        "Id": "CacaoNibs",
+        "Name": "카카오닙스",
+        "IconAddress": "Ingredient/CacaoNibs"
+    },
+    {
+        "Id": "CocoaMass",
+        "Name": "카카오매스",
+        "IconAddress": "Ingredient/CocoaMass"
+    },
+    {
+        "Id": "CocoaButter",
+        "Name": "카카오버터",
+        "IconAddress": "Ingredient/CocoaButter"
+    },
+    {
+        "Id": "CocoaPowder",
+        "Name": "코코아 파우더",
+        "IconAddress": "Ingredient/CocoaPowder"
+    },
+    {
+        "Id": "Sugar",
+        "Name": "설탕",
+        "IconAddress": "Ingredient/Sugar"
+    },
+    {
+        "Id": "Milk",
+        "Name": "우유",
+        "IconAddress": "Ingredient/Milk"
+    },
+    {
+        "Id": "MilkPowder",
+        "Name": "분유",
+        "IconAddress": "Ingredient/MilkPowder"
+    },
+    {
+        "Id": "Vanilla",
+        "Name": "바닐라",
+        "IconAddress": "Ingredient/Vanilla"
+    },
+    {
+        "Id": "SeaSalt",
+        "Name": "천일염",
+        "IconAddress": "Ingredient/SeaSalt"
+    },
+    {
+        "Id": "Hazelnut",
+        "Name": "헤이즐넛",
+        "IconAddress": "Ingredient/Hazelnut"
+    },
+    {
+        "Id": "Almond",
+        "Name": "아몬드",
+        "IconAddress": "Ingredient/Almond"
+    },
+    {
+        "Id": "Strawberry",
+        "Name": "딸기",
+        "IconAddress": "Ingredient/Strawberry"
+    },
+    {
+        "Id": "Mint",
+        "Name": "민트",
+        "IconAddress": "Ingredient/Mint"
+    }
+]

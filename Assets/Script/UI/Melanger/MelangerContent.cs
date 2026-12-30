@@ -101,7 +101,8 @@ namespace MyChocolate
             if (!_shine)
                 return;
 
-            _shine.transform.localPosition = new Vector3(_isLeft ? -150f : 136f, _isLeft ? 64f : 113f, 0f);
+            // 도트 한 칸이 4 단위이므로 반짝임이 멜란저와 같은 격자에 놓이는 좌표를 사용한다.
+            _shine.transform.localPosition = new Vector3(_isLeft ? -118f : 110f, _isLeft ? 58f : 94f, 0f);
             _shine.GetComponent<Animator>().speed = _viewModel.Speed;
         }
 

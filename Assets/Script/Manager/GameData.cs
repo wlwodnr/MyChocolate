@@ -10,3 +10,10 @@ public class Default : GameDataBase
     public string aaa;
     public int bbb;
 }
+
+[System.Serializable]
+public class IngredientData : GameDataBase
+{
+    public string Name;
+    public string IconAddress;
+}
