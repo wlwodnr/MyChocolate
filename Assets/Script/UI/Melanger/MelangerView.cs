@@ -17,8 +17,6 @@ namespace MyChocolate
 
         private MelangerService _service;
         private MelangerViewModel _viewModel;
-        private Font _font;
-        private TMP_FontAsset _fontAsset;
 
         /// <summary>버튼이 사용할 서비스와 표시 데이터를 연결한다.</summary>
         public void Init(MelangerService service)
@@ -26,19 +24,6 @@ namespace MyChocolate
             UnBind();
             _service = service;
             _viewModel = service.ViewModel;
-            if (!_fontAsset)
-            {
-                _font = Font.CreateDynamicFontFromOSFont(new[] { "Malgun Gothic Bold", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR" }, 32);
-                if (_font)
-                {
-                    _fontAsset = TMP_FontAsset.CreateFontAsset(_font);
-                    foreach (TextMeshProUGUI label in GetComponentsInChildren<TextMeshProUGUI>(true))
-                    {
-                        label.font = _fontAsset;
-                    }
-                }
-            }
-
             if (isActiveAndEnabled)
             {
                 Bind();
@@ -124,24 +109,6 @@ namespace MyChocolate
             Text_Status.text = "멜란저  ·  " + _viewModel.State.Label;
             Text_Play.text = running ? "일시 정지" : _viewModel.State == MelangerState.Paused ? "재개" : "시작";
             Button_Play.ChangeButtonImage(running ? Sprite_Pause : Sprite_Play);
-        }
-
-        private void OnDestroy()
-        {
-            if (_fontAsset)
-            {
-                Destroy(_fontAsset.material);
-                foreach (Texture2D texture in _fontAsset.atlasTextures)
-                {
-                    Destroy(texture);
-                }
-                Destroy(_fontAsset);
-            }
-
-            if (_font)
-            {
-                Destroy(_font);
-            }
         }
     }
 }
