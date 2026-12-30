@@ -1,0 +1,1204 @@
+fileFormatVersion: 2
+guid: f1780d4038de3144f8c9a2d30d5fec3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6147711008926142963
+    second: ButterPool_0
+  - first:
+      213: -656451387986648671
+    second: ButterPool_1
+  - first:
+      213: 6583378422897540103
+    second: ButterPool_2
+  - first:
+      213: -4934756850174476002
+    second: ButterPool_3
+  - first:
+      213: 1435869307370192411
+    second: ButterPool_4
+  - first:
+      213: -7535571270678084306
+    second: ButterPool_5
+  - first:
+      213: 9064623786692512584
+    second: ButterPool_6
+  - first:
+      213: -598878225297144595
+    second: ButterPool_7
+  - first:
+      213: -4513444948968312505
+    second: ButterPool_8
+  - first:
+      213: 6410029627637921779
+    second: ButterPool_9
+  - first:
+      213: 867501534008548556
+    second: ButterPool_10
+  - first:
+      213: -5819976227859223633
+    second: ButterPool_11
+  - first:
+      213: 6116433246046831397
+    second: ButterPool_12
+  - first:
+      213: -7466316107477783495
+    second: ButterPool_13
+  - first:
+      213: 4406181410266320877
+    second: ButterPool_14
+  - first:
+      213: -6515079022890855333
+    second: ButterPool_15
+  - first:
+      213: -7682738352202689151
+    second: ButterPool_16
+  - first:
+      213: -4803070462075509120
+    second: ButterPool_17
+  - first:
+      213: -2729516677127664625
+    second: ButterPool_18
+  - first:
+      213: -4651101352155007004
+    second: ButterPool_19
+  - first:
+      213: -6751438306328532038
+    second: ButterPool_20
+  - first:
+      213: 8239589956333786955
+    second: ButterPool_21
+  - first:
+      213: 2339175626618005707
+    second: ButterPool_22
+  - first:
+      213: -8676536042292519222
+    second: ButterPool_23
+  - first:
+      213: -1429727474048874938
+    second: ButterPool_24
+  - first:
+      213: 7304138366525719900
+    second: ButterPool_25
+  - first:
+      213: 2575868553679504280
+    second: ButterPool_26
+  - first:
+      213: 3245360173312589251
+    second: ButterPool_27
+  - first:
+      213: 7926371040748470514
+    second: ButterPool_28
+  - first:
+      213: -7300881793312441233
+    second: ButterPool_29
+  - first:
+      213: 3700809723423448392
+    second: ButterPool_30
+  - first:
+      213: 979928836828389765
+    second: ButterPool_31
+  - first:
+      213: 6926579744375029149
+    second: ButterPool_32
+  - first:
+      213: -1150080771366769427
+    second: ButterPool_33
+  - first:
+      213: 5151201544813572839
+    second: ButterPool_34
+  - first:
+      213: 5115695763896612039
+    second: ButterPool_35
+  - first:
+      213: -6439470922851892585
+    second: ButterPool_36
+  - first:
+      213: 1387752399974181492
+    second: ButterPool_37
+  - first:
+      213: -7332054240076198330
+    second: ButterPool_38
+  - first:
+      213: -1458043422170997271
+    second: ButterPool_39
+  - first:
+      213: -6402565419472821869
+    second: ButterPool_40
+  - first:
+      213: 5273929031487473013
+    second: ButterPool_41
+  - first:
+      213: 2986634556602428285
+    second: ButterPool_42
+  - first:
+      213: -6417700297340951768
+    second: ButterPool_43
+  - first:
+      213: 289115197536879498
+    second: ButterPool_44
+  - first:
+      213: 2106531631128696442
+    second: ButterPool_45
+  - first:
+      213: -2438624064003367352
+    second: ButterPool_46
+  - first:
+      213: -2168754186608879568
+    second: ButterPool_47
+  - first:
+      213: -643656683495935970
+    second: ButterPool_48
+  - first:
+      213: -767460408347121413
+    second: ButterPool_49
+  - first:
+      213: 6158863957410630965
+    second: ButterPool_50
+  - first:
+      213: 195535013795608232
+    second: ButterPool_51
+  - first:
+      213: 681449184452982356
+    second: ButterPool_52
+  - first:
+      213: 5141770534565388828
+    second: ButterPool_53
+  - first:
+      213: 1870931476330581477
+    second: ButterPool_54
+  - first:
+      213: -829872055353839732
+    second: ButterPool_55
+  - first:
+      213: -229745083714493250
+    second: ButterPool_56
+  - first:
+      213: 5604289158418939165
+    second: ButterPool_57
+  - first:
+      213: -4278696035565513351
+    second: ButterPool_58
+  - first:
+      213: -5196369264130863333
+    second: ButterPool_59
+  - first:
+      213: 6220933134661067314
+    second: ButterPool_60
+  - first:
+      213: 7360479061227219710
+    second: ButterPool_61
+  - first:
+      213: -2810667953251089633
+    second: ButterPool_62
+  - first:
+      213: 75282543260814028
+    second: ButterPool_63
+  - first:
+      213: -5214862823064915843
+    second: ButterPool_64
+  - first:
+      213: 8435771623941855801
+    second: ButterPool_65
+  - first:
+      213: -4302790083075553449
+    second: ButterPool_66
+  - first:
+      213: -9157692766647381140
+    second: ButterPool_67
+  - first:
+      213: -7809760380512139891
+    second: ButterPool_68
+  - first:
+      213: -3508874551140247013
+    second: ButterPool_69
+  - first:
+      213: 4020459650007347376
+    second: ButterPool_70
+  - first:
+      213: -2117675823858032507
+    second: ButterPool_71
+  - first:
+      213: 1698562460363189708
+    second: ButterPool_72
+  - first:
+      213: -6161517289914707247
+    second: ButterPool_73
+  - first:
+      213: 1674158741487829802
+    second: ButterPool_74
+  - first:
+      213: -4217499250491887203
+    second: ButterPool_75
+  - first:
+      213: -512893613679564383
+    second: ButterPool_76
+  - first:
+      213: -6704595744173859674
+    second: ButterPool_77
+  - first:
+      213: -4885693460466990931
+    second: ButterPool_78
+  - first:
+      213: 3364366336457268382
+    second: ButterPool_79
+  - first:
+      213: -8317911266372471884
+    second: ButterPool_80
+  - first:
+      213: -567488275961132506
+    second: ButterPool_81
+  - first:
+      213: 2457171813455361189
+    second: ButterPool_82
+  - first:
+      213: -953536745036641209
+    second: ButterPool_83
+  - first:
+      213: -6326359374195000094
+    second: ButterPool_84
+  - first:
+      213: -2349824240964799485
+    second: ButterPool_85
+  - first:
+      213: -5409647021549379112
+    second: ButterPool_86
+  - first:
+      213: 1042272392721794873
+    second: ButterPool_87
+  - first:
+      213: -7414078948758388974
+    second: ButterPool_88
+  - first:
+      213: -8061899500743755476
+    second: ButterPool_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ButterPool_Solid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0f5999a00d60649a76bb05ae67db0d
+      internalID: -309731897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b7071cde1050c4f974bde172f78d71
+      internalID: -738800038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f44c690d9382a41a779d16df56034f
+      internalID: -523036757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d78b6af915e434090e0935c6c9f338
+      internalID: -609601808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99761b61fa295249a3ff3d37a09503c
+      internalID: -1875063980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d3266788359f5947a9b1c6c27d41a70
+      internalID: 2136394876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2f6c74720e6f84b8c0ed7b2d1ece59
+      internalID: 1637684751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Solid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9843c0a2ca80c13468e8a3c181274b96
+      internalID: 378423487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31411e3dd2deadf47885896d3de66a31
+      internalID: -1352385214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c0a1a3d581e7f744bc45bce43336587
+      internalID: 740102336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a7ed1bf87552c4a95252cb9bf501f6
+      internalID: 475247924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02321950a8e24934e899f10b301df471
+      internalID: 1446152639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509c14cf122fd58409ecacb30001dec8
+      internalID: -129755344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eddc794b98afab0468d0213d549654de
+      internalID: 1717591556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3244174e2206d384b98bfde20e4a5dac
+      internalID: 241967890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Crushed_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7f0a8402866f144ac49be9fe705e9d
+      internalID: -1226784156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e1008bccc6ea44aafd7afa27ead0ae
+      internalID: 2015268849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb761df647ac9142989b19331147e41
+      internalID: -1722221158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4c29dfd83872834097fdf287064f8de
+      internalID: -868043469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad07837ea6a23544a7740c7a1872c9b
+      internalID: 1506673157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94178912c18273a418ca63766366b296
+      internalID: -100881870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74e9fe025ed10d245a28337f91add7ef
+      internalID: -2043328002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1f0050085587644b5db7e58c631a55
+      internalID: -1972543260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Paste_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecf3cdb0ebcf7e47b2564f3cb48732d
+      internalID: 410227997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef8628cf0b8bb084b85b0286dec84826
+      internalID: 1970102716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae99e4e729107cc40b1575eb761306ab
+      internalID: -297821337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95538fb6f3d240c42851dd2532bcb008
+      internalID: -1716654957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8402aeb220099f444a71bdb8b51ffd38
+      internalID: 623264533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e302ad97825c64e9b1ccda9cfd92c4
+      internalID: 94391026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cf6942bbf2d854e81097cdabcb1384
+      internalID: 432591608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9064a2e32aee2ec428ef1ddb49368eb8
+      internalID: -1232669631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterPool_Liquid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b0e4c18e6cc9c24691b66b540fdb4a5
+      internalID: 584165519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16d51e165c0f06d42b2d3cade3d7260b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ButterPool_Crushed_0: -1352385214
+      ButterPool_Crushed_1: 740102336
+      ButterPool_Crushed_2: 475247924
+      ButterPool_Crushed_3: 1446152639
+      ButterPool_Crushed_4: -129755344
+      ButterPool_Crushed_5: 1717591556
+      ButterPool_Crushed_6: 241967890
+      ButterPool_Crushed_7: -1226784156
+      ButterPool_Liquid_0: 1970102716
+      ButterPool_Liquid_1: -297821337
+      ButterPool_Liquid_2: -1716654957
+      ButterPool_Liquid_3: 623264533
+      ButterPool_Liquid_4: 94391026
+      ButterPool_Liquid_5: 432591608
+      ButterPool_Liquid_6: -1232669631
+      ButterPool_Liquid_7: 584165519
+      ButterPool_Paste_0: 2015268849
+      ButterPool_Paste_1: -1722221158
+      ButterPool_Paste_2: -868043469
+      ButterPool_Paste_3: 1506673157
+      ButterPool_Paste_4: -100881870
+      ButterPool_Paste_5: -2043328002
+      ButterPool_Paste_6: -1972543260
+      ButterPool_Paste_7: 410227997
+      ButterPool_Solid_0: -309731897
+      ButterPool_Solid_1: -738800038
+      ButterPool_Solid_2: -523036757
+      ButterPool_Solid_3: -609601808
+      ButterPool_Solid_4: -1875063980
+      ButterPool_Solid_5: 2136394876
+      ButterPool_Solid_6: 1637684751
+      ButterPool_Solid_7: 378423487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

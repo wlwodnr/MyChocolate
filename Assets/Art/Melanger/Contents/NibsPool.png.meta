@@ -1,0 +1,1204 @@
+fileFormatVersion: 2
+guid: 58b143c33081ba34b891bdbbcc1d9757
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2376391540601059334
+    second: NibsPool_0
+  - first:
+      213: -4028701330207335214
+    second: NibsPool_1
+  - first:
+      213: 4927782816490692152
+    second: NibsPool_2
+  - first:
+      213: -1440422723047434635
+    second: NibsPool_3
+  - first:
+      213: 4497023047891861940
+    second: NibsPool_4
+  - first:
+      213: 4965173413161338302
+    second: NibsPool_5
+  - first:
+      213: -66973770888938804
+    second: NibsPool_6
+  - first:
+      213: 4484333783201250052
+    second: NibsPool_7
+  - first:
+      213: 7958295738602755846
+    second: NibsPool_8
+  - first:
+      213: -818076734723455714
+    second: NibsPool_9
+  - first:
+      213: 7599552131357330358
+    second: NibsPool_10
+  - first:
+      213: 2116153778046129682
+    second: NibsPool_11
+  - first:
+      213: 7822306321969751417
+    second: NibsPool_12
+  - first:
+      213: -1904571739317545590
+    second: NibsPool_13
+  - first:
+      213: 8643042540275157232
+    second: NibsPool_14
+  - first:
+      213: -1210248840862721257
+    second: NibsPool_15
+  - first:
+      213: 7541340083933504965
+    second: NibsPool_16
+  - first:
+      213: 8420889178562470145
+    second: NibsPool_17
+  - first:
+      213: -2797596765192290118
+    second: NibsPool_18
+  - first:
+      213: 915888555991803090
+    second: NibsPool_19
+  - first:
+      213: 6871939343126819676
+    second: NibsPool_20
+  - first:
+      213: 1995980430802333273
+    second: NibsPool_21
+  - first:
+      213: 9019506323989186523
+    second: NibsPool_22
+  - first:
+      213: 7154623154084006954
+    second: NibsPool_23
+  - first:
+      213: 8435462010830128959
+    second: NibsPool_24
+  - first:
+      213: -3233609956203636005
+    second: NibsPool_25
+  - first:
+      213: 7725198808685979734
+    second: NibsPool_26
+  - first:
+      213: -4408792524788973991
+    second: NibsPool_27
+  - first:
+      213: -2735664497480373674
+    second: NibsPool_28
+  - first:
+      213: -258874956803652334
+    second: NibsPool_29
+  - first:
+      213: 1967684424039363020
+    second: NibsPool_30
+  - first:
+      213: -7959040550106053603
+    second: NibsPool_31
+  - first:
+      213: -3288187680295679746
+    second: NibsPool_32
+  - first:
+      213: 7746045451116570787
+    second: NibsPool_33
+  - first:
+      213: -8757568790945823276
+    second: NibsPool_34
+  - first:
+      213: -1450621633789725379
+    second: NibsPool_35
+  - first:
+      213: 1597457566570892988
+    second: NibsPool_36
+  - first:
+      213: 94639744993623331
+    second: NibsPool_37
+  - first:
+      213: -4569603517652705602
+    second: NibsPool_38
+  - first:
+      213: 5841802807803549659
+    second: NibsPool_39
+  - first:
+      213: -8390988516408105019
+    second: NibsPool_40
+  - first:
+      213: -4622019481188395755
+    second: NibsPool_41
+  - first:
+      213: 3155684933897760013
+    second: NibsPool_42
+  - first:
+      213: 8570144894057500996
+    second: NibsPool_43
+  - first:
+      213: -3231480664096039436
+    second: NibsPool_44
+  - first:
+      213: -5958122940118061405
+    second: NibsPool_45
+  - first:
+      213: 7042487500598086175
+    second: NibsPool_46
+  - first:
+      213: -5118439829840144015
+    second: NibsPool_47
+  - first:
+      213: 1246005496370872391
+    second: NibsPool_48
+  - first:
+      213: 5415032232228894637
+    second: NibsPool_49
+  - first:
+      213: 1512621682932818806
+    second: NibsPool_50
+  - first:
+      213: -3230553040547307131
+    second: NibsPool_51
+  - first:
+      213: -9162139530277378115
+    second: NibsPool_52
+  - first:
+      213: -1752943127765094109
+    second: NibsPool_53
+  - first:
+      213: -7147526581357827952
+    second: NibsPool_54
+  - first:
+      213: -25063042362394658
+    second: NibsPool_55
+  - first:
+      213: 6368465994213224681
+    second: NibsPool_56
+  - first:
+      213: -8934112768262879208
+    second: NibsPool_57
+  - first:
+      213: -1522285277061475758
+    second: NibsPool_58
+  - first:
+      213: -3858761232541571731
+    second: NibsPool_59
+  - first:
+      213: 27659299417267078
+    second: NibsPool_60
+  - first:
+      213: 4902385984132382905
+    second: NibsPool_61
+  - first:
+      213: 7109654679281599406
+    second: NibsPool_62
+  - first:
+      213: -1621000388354939191
+    second: NibsPool_63
+  - first:
+      213: 8395239556857651196
+    second: NibsPool_64
+  - first:
+      213: 5666697595890825189
+    second: NibsPool_65
+  - first:
+      213: -5938528207026299415
+    second: NibsPool_66
+  - first:
+      213: -1718587987865826953
+    second: NibsPool_67
+  - first:
+      213: 5113176453041630537
+    second: NibsPool_68
+  - first:
+      213: 8616388861515770898
+    second: NibsPool_69
+  - first:
+      213: -8668848545769596821
+    second: NibsPool_70
+  - first:
+      213: -3096014237312630973
+    second: NibsPool_71
+  - first:
+      213: -2395554510665204250
+    second: NibsPool_72
+  - first:
+      213: -5018662921214919004
+    second: NibsPool_73
+  - first:
+      213: -2681298839727319655
+    second: NibsPool_74
+  - first:
+      213: -7812032410865129843
+    second: NibsPool_75
+  - first:
+      213: 6759249998099231422
+    second: NibsPool_76
+  - first:
+      213: -795715962299004506
+    second: NibsPool_77
+  - first:
+      213: 5713015197353594545
+    second: NibsPool_78
+  - first:
+      213: -5706099334220884710
+    second: NibsPool_79
+  - first:
+      213: -1139484861940059893
+    second: NibsPool_80
+  - first:
+      213: -7084739416674091909
+    second: NibsPool_81
+  - first:
+      213: 4144152831838350337
+    second: NibsPool_82
+  - first:
+      213: 3698216226567586127
+    second: NibsPool_83
+  - first:
+      213: -4842401197016217886
+    second: NibsPool_84
+  - first:
+      213: -302440076947830287
+    second: NibsPool_85
+  - first:
+      213: 2916003492563488011
+    second: NibsPool_86
+  - first:
+      213: -2758365307549647581
+    second: NibsPool_87
+  - first:
+      213: 367798581757042403
+    second: NibsPool_88
+  - first:
+      213: 4827250182169903910
+    second: NibsPool_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NibsPool_Solid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144b64b24a2e30f4ca47fadad785ad5f
+      internalID: -572509224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb903bb6219a3384d83c9c659833f40e
+      internalID: 1045279644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72466dddbbf77a4c828b9c23d870204
+      internalID: 159426637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ae1c97b3141ce4d86f7e52bb8fef56
+      internalID: -794774253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71356b25fa5ca4409b56e4488030646
+      internalID: -1356585849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed55f8c045cec9f4daad14261df066c3
+      internalID: 1945564106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fea479b22e62aa44a00660e7d8b865d
+      internalID: -429506625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Solid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb826857a9c893049a65dca973c269bc
+      internalID: -1218167877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e9f50024d416e4b97ae0f3b5a6d85e
+      internalID: -1942334879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d36fa83fe893434f809f72d192fb118
+      internalID: 653838360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dace6dde7aa71c45870d1badb96aa72
+      internalID: 1143899321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3b91b4fd4e35146a59c3e86951632f
+      internalID: 995082289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f44b31e8c034f74c8458d5e6b5bd1c9
+      internalID: -1068963357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2f2c62cb18daf4cb93fdc6752c4273
+      internalID: -1023767082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dec5ad69ff8a0a7428efbc2b346390a0
+      internalID: 1432117519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Crushed_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7eed351f6c58d49b13f3ddd7947c2e
+      internalID: -251428716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1546a81a4801c141baf05fa0c581454
+      internalID: -426222263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a5afb5dba4d1a4db5f0f16307e05d5
+      internalID: 816358217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569d18db4dd8c8d4bbdbfe6ab4edb2ff
+      internalID: 820267785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c469024cb65ff764aa39415993faeb5e
+      internalID: -1423341740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2964094cbf213c24e9394cb77bdc9ea3
+      internalID: -1014345392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6fc819bc83816a438593283c571b4f7
+      internalID: -1311893813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e48a3b0f0585f4aa366f7ef8face49
+      internalID: 173914565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Paste_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4accfafdcf705e344ae5e9ad21574772
+      internalID: -1757299154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18108cd05743c59499c7f14607b02665
+      internalID: 99478653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f081bac1c1418547b035a4edcd6aa2c
+      internalID: 1818750329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297f6ab373eaa124ea6bc3982a9af122
+      internalID: -1129275767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 006458272199be641abb076e3eea24f2
+      internalID: 1598940076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72b96570318d44848810ac87262c4c09
+      internalID: -827237214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2971481a74a3d04cbe385a8ae4029dd
+      internalID: 1127921251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcb6dee0f9498874093c11fabfe11f38
+      internalID: -836997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NibsPool_Liquid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2ad9db2a134fe4584aba0341e87e7e
+      internalID: 1073228118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b310c3e9793f2e1409004d4ade14674d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NibsPool_Crushed_0: -1942334879
+      NibsPool_Crushed_1: 653838360
+      NibsPool_Crushed_2: 1143899321
+      NibsPool_Crushed_3: 995082289
+      NibsPool_Crushed_4: -1068963357
+      NibsPool_Crushed_5: -1023767082
+      NibsPool_Crushed_6: 1432117519
+      NibsPool_Crushed_7: -251428716
+      NibsPool_Liquid_0: 99478653
+      NibsPool_Liquid_1: 1818750329
+      NibsPool_Liquid_2: -1129275767
+      NibsPool_Liquid_3: 1598940076
+      NibsPool_Liquid_4: -827237214
+      NibsPool_Liquid_5: 1127921251
+      NibsPool_Liquid_6: -836997
+      NibsPool_Liquid_7: 1073228118
+      NibsPool_Paste_0: -426222263
+      NibsPool_Paste_1: 816358217
+      NibsPool_Paste_2: 820267785
+      NibsPool_Paste_3: -1423341740
+      NibsPool_Paste_4: -1014345392
+      NibsPool_Paste_5: -1311893813
+      NibsPool_Paste_6: 173914565
+      NibsPool_Paste_7: -1757299154
+      NibsPool_Solid_0: -572509224
+      NibsPool_Solid_1: 1045279644
+      NibsPool_Solid_2: 159426637
+      NibsPool_Solid_3: -794774253
+      NibsPool_Solid_4: -1356585849
+      NibsPool_Solid_5: 1945564106
+      NibsPool_Solid_6: -429506625
+      NibsPool_Solid_7: -1218167877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

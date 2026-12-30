@@ -1,0 +1,1351 @@
+fileFormatVersion: 2
+guid: 00f57476d9d81004fb3da05380041792
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2012374025160109210
+    second: ButterBits_0
+  - first:
+      213: -6843705096629188091
+    second: ButterBits_1
+  - first:
+      213: -6273339848392278936
+    second: ButterBits_2
+  - first:
+      213: 7871074805413166131
+    second: ButterBits_3
+  - first:
+      213: -3769025597348627430
+    second: ButterBits_4
+  - first:
+      213: -9180173181312584346
+    second: ButterBits_5
+  - first:
+      213: -7667354903885822609
+    second: ButterBits_6
+  - first:
+      213: 5609523388401308376
+    second: ButterBits_7
+  - first:
+      213: 7143252707967360841
+    second: ButterBits_8
+  - first:
+      213: 4281085826277512447
+    second: ButterBits_9
+  - first:
+      213: 260113813358820784
+    second: ButterBits_10
+  - first:
+      213: -3360482703754520746
+    second: ButterBits_11
+  - first:
+      213: 6873022392237893376
+    second: ButterBits_12
+  - first:
+      213: 1420812343299866737
+    second: ButterBits_13
+  - first:
+      213: -779896024604897902
+    second: ButterBits_14
+  - first:
+      213: -4787680604981559243
+    second: ButterBits_15
+  - first:
+      213: -3971774767457718206
+    second: ButterBits_16
+  - first:
+      213: 8266410642629296836
+    second: ButterBits_17
+  - first:
+      213: -8434979199575575511
+    second: ButterBits_18
+  - first:
+      213: 6461273570119779849
+    second: ButterBits_19
+  - first:
+      213: 5117207562823519470
+    second: ButterBits_20
+  - first:
+      213: -1508658420206518709
+    second: ButterBits_21
+  - first:
+      213: 1913489245644523048
+    second: ButterBits_22
+  - first:
+      213: 6258410599443891826
+    second: ButterBits_23
+  - first:
+      213: -7489904671978463971
+    second: ButterBits_24
+  - first:
+      213: 2170099440496169177
+    second: ButterBits_25
+  - first:
+      213: -4688759490773250921
+    second: ButterBits_26
+  - first:
+      213: 730142363009346817
+    second: ButterBits_27
+  - first:
+      213: 1076517967734821372
+    second: ButterBits_28
+  - first:
+      213: -1791583216537919334
+    second: ButterBits_29
+  - first:
+      213: 7960805325539620716
+    second: ButterBits_30
+  - first:
+      213: 3896523341213664638
+    second: ButterBits_31
+  - first:
+      213: 2033019478840291739
+    second: ButterBits_32
+  - first:
+      213: -6707499627536908286
+    second: ButterBits_33
+  - first:
+      213: -6058879278425512215
+    second: ButterBits_34
+  - first:
+      213: -7870593713134618344
+    second: ButterBits_35
+  - first:
+      213: 28873322531519755
+    second: ButterBits_36
+  - first:
+      213: 8701277516939950814
+    second: ButterBits_37
+  - first:
+      213: 8679797776618847247
+    second: ButterBits_38
+  - first:
+      213: 352751845664208081
+    second: ButterBits_39
+  - first:
+      213: -5467099327719498848
+    second: ButterBits_40
+  - first:
+      213: 7716408679394102385
+    second: ButterBits_41
+  - first:
+      213: -6500176871386479708
+    second: ButterBits_42
+  - first:
+      213: -8699280979107990810
+    second: ButterBits_43
+  - first:
+      213: 26325710117575353
+    second: ButterBits_44
+  - first:
+      213: 3545388837731103249
+    second: ButterBits_45
+  - first:
+      213: 8287148580347619840
+    second: ButterBits_46
+  - first:
+      213: 1181864419387390313
+    second: ButterBits_47
+  - first:
+      213: 3298705261910693907
+    second: ButterBits_48
+  - first:
+      213: 8685728952802318229
+    second: ButterBits_49
+  - first:
+      213: 3742560730294717516
+    second: ButterBits_50
+  - first:
+      213: 1353762531220859395
+    second: ButterBits_51
+  - first:
+      213: -909426138143863780
+    second: ButterBits_52
+  - first:
+      213: -4513791408615944415
+    second: ButterBits_53
+  - first:
+      213: 2787802760681228303
+    second: ButterBits_54
+  - first:
+      213: -7361661361034689141
+    second: ButterBits_55
+  - first:
+      213: -1520497968964003246
+    second: ButterBits_56
+  - first:
+      213: -3776636286365553635
+    second: ButterBits_57
+  - first:
+      213: 6507458420517274632
+    second: ButterBits_58
+  - first:
+      213: -2430324217198117443
+    second: ButterBits_59
+  - first:
+      213: -6110565637635300063
+    second: ButterBits_60
+  - first:
+      213: 2274311176068893604
+    second: ButterBits_61
+  - first:
+      213: -369890311258501360
+    second: ButterBits_62
+  - first:
+      213: 441209171834032315
+    second: ButterBits_63
+  - first:
+      213: 2167159194555667663
+    second: ButterBits_64
+  - first:
+      213: -5084490584473588574
+    second: ButterBits_65
+  - first:
+      213: 2163993481546455291
+    second: ButterBits_66
+  - first:
+      213: 8028919134637053401
+    second: ButterBits_67
+  - first:
+      213: -1695272758991514300
+    second: ButterBits_68
+  - first:
+      213: -2231857974930231422
+    second: ButterBits_69
+  - first:
+      213: 3155690952832830812
+    second: ButterBits_70
+  - first:
+      213: 8416458802537189356
+    second: ButterBits_71
+  - first:
+      213: 3467719700754412901
+    second: ButterBits_72
+  - first:
+      213: 890669114918232387
+    second: ButterBits_73
+  - first:
+      213: 2159153402180202725
+    second: ButterBits_74
+  - first:
+      213: 1389627780787042524
+    second: ButterBits_75
+  - first:
+      213: 1212793815381439079
+    second: ButterBits_76
+  - first:
+      213: -6320768250472255412
+    second: ButterBits_77
+  - first:
+      213: 4380243769918101399
+    second: ButterBits_78
+  - first:
+      213: 7045541114245966076
+    second: ButterBits_79
+  - first:
+      213: -8918451169667733346
+    second: ButterBits_80
+  - first:
+      213: -2213064196307739982
+    second: ButterBits_81
+  - first:
+      213: -8394314940844367531
+    second: ButterBits_82
+  - first:
+      213: -4211524502094180248
+    second: ButterBits_83
+  - first:
+      213: 9011388960925498056
+    second: ButterBits_84
+  - first:
+      213: 8599199273271533050
+    second: ButterBits_85
+  - first:
+      213: 5513045968479646989
+    second: ButterBits_86
+  - first:
+      213: 2202373371782233355
+    second: ButterBits_87
+  - first:
+      213: 2621046967166995306
+    second: ButterBits_88
+  - first:
+      213: -7765829405637856470
+    second: ButterBits_89
+  - first:
+      213: 444301987999940590
+    second: ButterBits_90
+  - first:
+      213: 2603434223857185618
+    second: ButterBits_91
+  - first:
+      213: 5348792651972392137
+    second: ButterBits_92
+  - first:
+      213: -5579025541379253681
+    second: ButterBits_93
+  - first:
+      213: 3984306722132505215
+    second: ButterBits_94
+  - first:
+      213: 8057452526054933056
+    second: ButterBits_95
+  - first:
+      213: -5331314819252731358
+    second: ButterBits_96
+  - first:
+      213: 3253309678563506184
+    second: ButterBits_97
+  - first:
+      213: 3357842678934111254
+    second: ButterBits_98
+  - first:
+      213: 3951543042811597568
+    second: ButterBits_99
+  - first:
+      213: 3325487985824777977
+    second: ButterBits_100
+  - first:
+      213: 5238318426285962554
+    second: ButterBits_101
+  - first:
+      213: 2811662812613975071
+    second: ButterBits_102
+  - first:
+      213: 2577037375837970378
+    second: ButterBits_103
+  - first:
+      213: -7037242458527642809
+    second: ButterBits_104
+  - first:
+      213: 7511797596525851427
+    second: ButterBits_105
+  - first:
+      213: -6139962036041382385
+    second: ButterBits_106
+  - first:
+      213: 3934825037789105395
+    second: ButterBits_107
+  - first:
+      213: -1979872033474539514
+    second: ButterBits_108
+  - first:
+      213: -2368762436411221635
+    second: ButterBits_109
+  - first:
+      213: 6564472934377654501
+    second: ButterBits_110
+  - first:
+      213: 6252886569424832917
+    second: ButterBits_111
+  - first:
+      213: -4253711582665379964
+    second: ButterBits_112
+  - first:
+      213: 1413781167142005006
+    second: ButterBits_113
+  - first:
+      213: 2386480283417646984
+    second: ButterBits_114
+  - first:
+      213: 6570745625961259081
+    second: ButterBits_115
+  - first:
+      213: -4258777779185824852
+    second: ButterBits_116
+  - first:
+      213: -2541565958668068181
+    second: ButterBits_117
+  - first:
+      213: 2247674824557226376
+    second: ButterBits_118
+  - first:
+      213: 673898435207828721
+    second: ButterBits_119
+  - first:
+      213: 1058863921397821179
+    second: ButterBits_120
+  - first:
+      213: 1491182581482029490
+    second: ButterBits_121
+  - first:
+      213: 4937470775591528518
+    second: ButterBits_122
+  - first:
+      213: -8626251584963534139
+    second: ButterBits_123
+  - first:
+      213: -8951763058668090827
+    second: ButterBits_124
+  - first:
+      213: -5019974006271397539
+    second: ButterBits_125
+  - first:
+      213: -4062742212946491237
+    second: ButterBits_126
+  - first:
+      213: -4504120520140955553
+    second: ButterBits_127
+  - first:
+      213: 1625641312232588786
+    second: ButterBits_128
+  - first:
+      213: -2464190909972255539
+    second: ButterBits_129
+  - first:
+      213: 3391308719548261165
+    second: ButterBits_130
+  - first:
+      213: -3744096661758115434
+    second: ButterBits_131
+  - first:
+      213: -8674600059092759348
+    second: ButterBits_132
+  - first:
+      213: -5555344781972375661
+    second: ButterBits_133
+  - first:
+      213: -4969532349402549862
+    second: ButterBits_134
+  - first:
+      213: -2060512404300388273
+    second: ButterBits_135
+  - first:
+      213: 2014645959967277098
+    second: ButterBits_136
+  - first:
+      213: -3983440729211575365
+    second: ButterBits_137
+  - first:
+      213: -961126140646286544
+    second: ButterBits_138
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ButterBits_Solid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b6cbbb9edfa3648a02f620d7055e06
+      internalID: 131852273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36fb5ce66c38354479bad70f9efc2349
+      internalID: 438413435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fa705becee5764eacf7af73b14fbd6
+      internalID: 250827471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85851c2fc2ba7a6448e9516a516e74b1
+      internalID: -179901739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9913b7a7062667c43b96cce414a38b98
+      internalID: 803788779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bfc2a2a07944f144b6f54218a1da5aa
+      internalID: -2127470383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6495e313b1b483448965f28b4fa7918c
+      internalID: -2113999487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Solid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78e9dc68f80bb74ba950349e9d7c28e
+      internalID: 2104006602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280f9ddf01626c64da0bbb13df5afcea
+      internalID: 514486686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82422207e8bb93943b59ef676b30abac
+      internalID: 1206189423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76a692eb2202af940ad7ec3c44243461
+      internalID: -875537307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056910069c95fa44e9840aea5688cede
+      internalID: -1537764166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0246b363f789d81478487556ccd328db
+      internalID: -785441400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd71f544cdec17498a381a498123e4a
+      internalID: -1274663553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96d8a8cc77facd1449ecc7ecab3027e9
+      internalID: -1859200660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Crushed_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6414ff33cbade4f814cc7d0f7578fb
+      internalID: 565503804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e211b7cda8c1c6e49ac407fd55b6a6ad
+      internalID: -369438700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 712c0b2a9a05211429057b50114af2cd
+      internalID: 2075302649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 603e93ad329776a40b7ae2f3e78c5f8f
+      internalID: -572691557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8b69f3ac63ee9c4baf0308464015684
+      internalID: 171703652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd009d99e40e3a44872d02b23b1828d
+      internalID: 172904283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32b63b062f9f97459d0ccb1da6ff988
+      internalID: -1403137597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79ebe89f023d284094d0ee03cce5aa0
+      internalID: 515889090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Paste_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124530bb0c58a884fa83e19210d208d1
+      internalID: 393571055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3ffac2ce96cb64594424f9916efb6c
+      internalID: -1851677125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655f6a53000c1a240aa414ffad30601e
+      internalID: 1188093172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba410858b412ce340bf9e8f3cb0845f1
+      internalID: 1074931432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f7275276d16ce04ba327f4db1b4c0b7
+      internalID: 1605053986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26580ad84bcc574585e873fe5a86ebb
+      internalID: 1163435256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3a0971379086e44882e94b7ce54331
+      internalID: -1910959937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca2b49fa52081e4ca4300d6cd80c17a
+      internalID: 1947698595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButterBits_Liquid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e88100f599c244d93b21a16cddc0fb
+      internalID: -1295101692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6d92552cb3c0af348b19e2a334c1be1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ButterBits_Crushed_0: 514486686
+      ButterBits_Crushed_1: 1206189423
+      ButterBits_Crushed_2: -875537307
+      ButterBits_Crushed_3: -1537764166
+      ButterBits_Crushed_4: -785441400
+      ButterBits_Crushed_5: -1274663553
+      ButterBits_Crushed_6: -1859200660
+      ButterBits_Crushed_7: 565503804
+      ButterBits_Liquid_0: -1851677125
+      ButterBits_Liquid_1: 1188093172
+      ButterBits_Liquid_2: 1074931432
+      ButterBits_Liquid_3: 1605053986
+      ButterBits_Liquid_4: 1163435256
+      ButterBits_Liquid_5: -1910959937
+      ButterBits_Liquid_6: 1947698595
+      ButterBits_Liquid_7: -1295101692
+      ButterBits_Paste_0: -369438700
+      ButterBits_Paste_1: 2075302649
+      ButterBits_Paste_2: -572691557
+      ButterBits_Paste_3: 171703652
+      ButterBits_Paste_4: 172904283
+      ButterBits_Paste_5: -1403137597
+      ButterBits_Paste_6: 515889090
+      ButterBits_Paste_7: 393571055
+      ButterBits_Solid_0: 131852273
+      ButterBits_Solid_1: 438413435
+      ButterBits_Solid_2: 250827471
+      ButterBits_Solid_3: -179901739
+      ButterBits_Solid_4: 803788779
+      ButterBits_Solid_5: -2127470383
+      ButterBits_Solid_6: -2113999487
+      ButterBits_Solid_7: 2104006602
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
