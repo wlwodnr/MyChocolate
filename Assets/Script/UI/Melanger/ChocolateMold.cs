@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -11,14 +12,12 @@ namespace MyChocolate
     // 몰드를 클릭하면 멜란저의 내용물을 부어 굳힌 뒤 완성된 초콜릿을 판 위에 쌓는다.
     public sealed class ChocolateMold : MonoBehaviour
     {
-        // 초콜릿의 바탕 재료에 따라 사용하는 그림.
-        [Serializable]
+        // ChocolateData의 주소에서 불러온 초콜릿 한 종류의 그림.
         private sealed class ChocolateSkin
         {
-            public string IngredientId;
+            public Sprite Sprite_Bar;
             public Sprite Sprite_Mold;
             public Sprite Sprite_Drop;
-            public Sprite Sprite_Chocolate;
         }
 
         // 화면의 도트 한 칸 크기. 움직이는 동안에도 배경과 같은 격자에 맞춘다.
@@ -35,7 +34,6 @@ namespace MyChocolate
         [SerializeField] private TextMeshProUGUI Text_Count;
         [SerializeField] private Sprite Sprite_Empty;
         [SerializeField] private Sprite Sprite_Ready;
-        [SerializeField] private List<ChocolateSkin> List_Skin;
         // 멜란저에서 내용물이 떠오르는 위치.
         [SerializeField] private Vector2 _pourPosition;
         [SerializeField] private float _pourHeight = 120f;
@@ -47,11 +45,18 @@ namespace MyChocolate
         [SerializeField] private Vector3 _shineOffset = new Vector3(-50f, 22f, 0f);
         [SerializeField] private float _shineTime = 0.6f;
 
+        private readonly Dictionary<string, ChocolateSkin> _skins = new Dictionary<string, ChocolateSkin>();
+        private readonly List<string> _loadedAddresses = new List<string>();
+        private ResourceManager _resources;
+        private bool _isLoaded;
         private MelangerViewModel _melangerViewModel;
         private ChocolateService _service;
         private ChocolateSkin _skin;
         private Sequence _motion;
         private Tween _shine;
+
+        // 완성된 초콜릿이 판에 놓였을 때 ChocolateData의 Id를 알린다.
+        public event Action<string> OnLandChocolate;
 
         /// <summary>완성 여부를 확인할 멜란저와 초콜릿을 만들 서비스를 연결한다.</summary>
         public void Init(MelangerViewModel melangerViewModel, ChocolateService service)
@@ -64,6 +69,11 @@ namespace MyChocolate
                 Bind();
                 UpdateView();
             }
+        }
+
+        private void Start()
+        {
+            LoadSkins().Forget();
         }
 
         private void OnEnable()
@@ -84,6 +94,65 @@ namespace MyChocolate
             Image_Flying.enabled = false;
             _shine.Kill();
             HideShine();
+        }
+
+        private void OnDestroy()
+        {
+            if (!_resources)
+                return;
+
+            foreach (string address in _loadedAddresses)
+            {
+                _resources.Release(address);
+            }
+        }
+
+        private async UniTask LoadSkins()
+        {
+            var token = destroyCancellationToken;
+            _resources = ResourceManager.Instance;
+            foreach (ChocolateData data in GameDataManager.Instance.GetAllData<ChocolateData>())
+            {
+                ChocolateSkin skin = new ChocolateSkin();
+                skin.Sprite_Bar = await LoadSprite(data.BarAddress);
+                skin.Sprite_Mold = await LoadSprite(data.MoldAddress);
+                skin.Sprite_Drop = await LoadSprite(data.DropAddress);
+                if (token.IsCancellationRequested)
+                    return;
+
+                _skins.Add(data.Id, skin);
+            }
+
+            _isLoaded = true;
+            if (_service != null && isActiveAndEnabled)
+            {
+                UpdateView();
+            }
+        }
+
+        private async UniTask<Sprite> LoadSprite(string address)
+        {
+            var token = destroyCancellationToken;
+            if (token.IsCancellationRequested)
+                return null;
+
+            ResourceManager resources = _resources;
+            Sprite sprite = await resources.LoadAsset<Sprite>(address);
+            if (!sprite)
+                return null;
+
+            // 불러오는 동안 화면이 사라졌으면 OnDestroy가 이미 지나갔으므로 바로 반환한다.
+            if (token.IsCancellationRequested)
+            {
+                if (resources)
+                {
+                    resources.Release(address);
+                }
+                return null;
+            }
+
+            _loadedAddresses.Add(address);
+            return sprite;
         }
 
         private void Bind()
@@ -111,7 +180,7 @@ namespace MyChocolate
 
         private void OnClickMold()
         {
-            if (_motion != null || !_service.MakeChocolate())
+            if (!_isLoaded || _motion != null || !_service.MakeChocolate())
                 return;
 
             PlayMotion();
@@ -125,12 +194,12 @@ namespace MyChocolate
             Vector3 moldPosition = Image_Mold.transform.localPosition;
             Vector3 slotPosition = List_Chocolate[slot].transform.localPosition;
 
-            _skin = GetSkin(_service.ViewModel.Chocolates[count - 1]);
+            _skin = _skins[_service.ViewModel.Chocolates[count - 1]];
             Image_Mold.sprite = Sprite_Empty;
             Image_Drop.sprite = _skin.Sprite_Drop;
             Image_Drop.transform.localPosition = _pourPosition;
             Image_Drop.enabled = true;
-            Image_Flying.sprite = _skin.Sprite_Chocolate;
+            Image_Flying.sprite = _skin.Sprite_Bar;
             Image_Flying.transform.localPosition = moldPosition;
 
             _motion = DOTween.Sequence();
@@ -175,6 +244,9 @@ namespace MyChocolate
             Image_Flying.enabled = false;
             UpdateView();
             PlayShine();
+
+            IReadOnlyList<string> chocolates = _service.ViewModel.Chocolates;
+            OnLandChocolate?.Invoke(chocolates[chocolates.Count - 1]);
         }
 
         // 초콜릿이 판에 놓인 순간에 한 번만 반짝인다.
@@ -207,6 +279,9 @@ namespace MyChocolate
 
         private void UpdateChocolates()
         {
+            if (!_isLoaded)
+                return;
+
             IReadOnlyList<string> chocolates = _service.ViewModel.Chocolates;
             int first = Mathf.Max(0, chocolates.Count - List_Chocolate.Count);
             for (int i = 0; i < List_Chocolate.Count; i++)
@@ -215,24 +290,12 @@ namespace MyChocolate
                 List_Chocolate[i].enabled = isVisible;
                 if (isVisible)
                 {
-                    List_Chocolate[i].sprite = GetSkin(chocolates[first + i]).Sprite_Chocolate;
+                    List_Chocolate[i].sprite = _skins[chocolates[first + i]].Sprite_Bar;
                 }
             }
 
             Text_Count.gameObject.SetActive(chocolates.Count > 0);
             Text_Count.text = chocolates.Count + "개";
-        }
-
-        private ChocolateSkin GetSkin(string ingredientId)
-        {
-            foreach (ChocolateSkin skin in List_Skin)
-            {
-                if (skin.IngredientId == ingredientId)
-                    return skin;
-            }
-
-            Debug.LogError($"[ChocolateMold] 초콜릿 그림을 확인하세요: {ingredientId}");
-            return List_Skin[0];
         }
     }
 }
