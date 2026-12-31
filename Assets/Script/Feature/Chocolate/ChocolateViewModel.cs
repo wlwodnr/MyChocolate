@@ -16,12 +16,12 @@ namespace MyChocolate
             _model = model;
         }
 
-        internal bool AddChocolate(string mainIngredientId)
+        internal bool AddChocolate(string chocolateId)
         {
-            if (string.IsNullOrEmpty(mainIngredientId))
+            if (string.IsNullOrEmpty(chocolateId))
                 return false;
 
-            _model.Chocolates.Add(mainIngredientId);
+            _model.Chocolates.Add(chocolateId);
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Chocolates)));
             return true;
         }
