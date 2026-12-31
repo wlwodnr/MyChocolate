@@ -77,7 +77,7 @@ namespace MyChocolate
             }
 
             _service = services.MelangerService;
-            await _screens.OpenMelangerUI(_service);
+            await _screens.OpenMelangerUI(_service, services.ChocolateService);
         }
 
         private void OnDestroy()
