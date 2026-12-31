@@ -31,7 +31,8 @@ namespace MyChocolate
 
             _motion.Kill();
             _targetLevel = level;
-            if (level < _level)
+            // 비웠을 때는 보이는 내용물이 없으므로 바로 바닥으로 돌린다.
+            if (amount == 0)
             {
                 SetLevel(level);
                 return;

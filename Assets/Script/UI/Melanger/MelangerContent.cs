@@ -86,15 +86,14 @@ namespace MyChocolate
             MixedIngredient nibs = _viewModel.GetIngredient(NibsId);
             MixedIngredient butter = _viewModel.GetIngredient(ButterId);
             MixedIngredient sugar = _viewModel.GetIngredient(SugarId);
-            bool hasNibs = nibs != null;
-            bool hasButter = butter != null;
+            string mainId = _viewModel.MainIngredientId;
 
             Surface_Contents.ShowAmount(_viewModel.TotalAmount);
             UpdateLayer(Layer_NibsPool, nibs, true);
-            UpdateLayer(Layer_ButterPool, butter, !hasNibs);
-            UpdateLayer(Layer_SugarPool, sugar, !hasNibs && !hasButter);
-            UpdateLayer(Layer_ButterBits, butter, hasNibs);
-            UpdateLayer(Layer_SugarBits, sugar, hasNibs || hasButter);
+            UpdateLayer(Layer_ButterPool, butter, mainId == ButterId);
+            UpdateLayer(Layer_SugarPool, sugar, mainId == SugarId);
+            UpdateLayer(Layer_ButterBits, butter, mainId != ButterId);
+            UpdateLayer(Layer_SugarBits, sugar, mainId != SugarId);
         }
 
         private void UpdateLayer(MelangerLayer layer, MixedIngredient ingredient, bool isVisible)

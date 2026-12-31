@@ -16,12 +16,13 @@ namespace MyChocolate
         [SerializeField] private Sprite Sprite_Play;
         [SerializeField] private Sprite Sprite_Pause;
         [SerializeField] private List<MelangerIngredient> List_Ingredient;
+        [SerializeField] private ChocolateMold Mold_Chocolate;
 
         private MelangerService _service;
         private MelangerViewModel _viewModel;
 
         /// <summary>버튼이 사용할 서비스와 표시 데이터를 연결한다.</summary>
-        public void Init(MelangerService service)
+        public void Init(MelangerService service, ChocolateService chocolateService)
         {
             UnBind();
             _service = service;
@@ -30,6 +31,7 @@ namespace MyChocolate
             {
                 ingredient.Init(service);
             }
+            Mold_Chocolate.Init(service.ViewModel, chocolateService);
 
             if (isActiveAndEnabled)
             {
