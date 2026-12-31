@@ -85,6 +85,7 @@ namespace MyChocolate
             if (_screens)
             {
                 _screens.CloseMelangerUI();
+                _screens.CloseShopUI();
             }
 
             // ResourceManager.Instantiate가 소유한 Addressables 인스턴스 핸들을 반환한다.
