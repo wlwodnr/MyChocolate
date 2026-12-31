@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: dab90923639cc8e42a415d35b9f2cee1
+guid: c81507c37c5b5a0449952498fd5bfd4d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1015048685876677447
-    second: DropNibs_0
+      213: -6601691336363857274
+    second: White_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DropNibs_0
+      name: White_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 14
-        height: 14
+        width: 54
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 74b086fd66d261e00800000000000000
-      internalID: 1015048685876677447
+      spriteID: 68a2243f4b41264a0800000000000000
+      internalID: -6601691336363857274
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DropNibs_0: 1015048685876677447
+      White_0: -6601691336363857274
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

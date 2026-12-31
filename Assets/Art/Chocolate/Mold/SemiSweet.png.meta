@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 03ec57e85b2995740a84d55a48e7ba7b
+guid: eada6df19ecf6f8419cf7e02f7aeab7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1102180572838153035
-    second: MoldButter_0
+      213: -1766073187673258082
+    second: SemiSweet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,7 +180,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MoldButter_0
+      name: SemiSweet_0
       rect:
         serializedVersion: 2
         x: 0
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b4bca52346bbb4f00800000000000000
-      internalID: 1102180572838153035
+      spriteID: e97c469fac5ad77e0800000000000000
+      internalID: -1766073187673258082
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MoldButter_0: 1102180572838153035
+      SemiSweet_0: -1766073187673258082
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

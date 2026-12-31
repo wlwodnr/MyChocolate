@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1b6ad0ae20fc02a448260619638108b7
+guid: f4de112e2761c7f4c9841ceb1531f2ea
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1240020654665804641
-    second: ChocolateNibs_0
+      213: 8002515075634770616
+    second: Couverture_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChocolateNibs_0
+      name: Couverture_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 42
-        height: 16
+        width: 54
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 16ba08b2730753110800000000000000
-      internalID: 1240020654665804641
+      spriteID: 8b23be8ef05ae0f60800000000000000
+      internalID: 8002515075634770616
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChocolateNibs_0: 1240020654665804641
+      Couverture_0: 8002515075634770616
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

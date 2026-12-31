@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bc9c516603ba1c548b2717e807ebb651
+guid: b7407379f4a0dcb419b7f955468574ab
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1886290087900305149
-    second: MoldSugar_0
+      213: 8002515075634770616
+    second: Couverture_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MoldSugar_0
+      name: Couverture_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 54
-        height: 26
+        width: 14
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 309ac57b82d82d5e0800000000000000
-      internalID: -1886290087900305149
+      spriteID: 8b23be8ef05ae0f60800000000000000
+      internalID: 8002515075634770616
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MoldSugar_0: -1886290087900305149
+      Couverture_0: 8002515075634770616
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

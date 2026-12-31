@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cccf86cfe3793924aadd70d5a8c63e61
+guid: 0b65052a07ae37b40a9bb5b68312321e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2897397654190940948
-    second: MoldNibs_0
+      213: 1420729466387002788
+    second: Cacao100_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MoldNibs_0
+      name: Cacao100_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 54
-        height: 26
+        width: 14
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 413e91fb0df953820800000000000000
-      internalID: 2897397654190940948
+      spriteID: 4a57ded1ce177b310800000000000000
+      internalID: 1420729466387002788
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MoldNibs_0: 2897397654190940948
+      Cacao100_0: 1420729466387002788
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2bfe7f949a0030745b81c9ca42068e1a
+guid: 2597514f9b79d344bb27caa357c96c45
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3739680830137628289
-    second: DropSugar_0
+      213: -2456337592447410214
+    second: Dark_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: DropSugar_0
+      name: Dark_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 14
-        height: 14
+        width: 54
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f790f42491cf91cc0800000000000000
-      internalID: -3739680830137628289
+      spriteID: adfdbb159f559edd0800000000000000
+      internalID: -2456337592447410214
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      DropSugar_0: -3739680830137628289
+      Dark_0: -2456337592447410214
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

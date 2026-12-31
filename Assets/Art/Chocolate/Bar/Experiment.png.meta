@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 433c6441402746b449804540e4a74ada
+guid: 450fbd516b5f10643ad1a51f06741a3f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -311674265088169191
-    second: ChocolateButter_0
+      213: 5768626397720332758
+    second: Experiment_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,7 +180,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChocolateButter_0
+      name: Experiment_0
       rect:
         serializedVersion: 2
         x: 0
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 91be9cf38e5bcabf0800000000000000
-      internalID: -311674265088169191
+      spriteID: 6d9cf0e25274e0050800000000000000
+      internalID: 5768626397720332758
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChocolateButter_0: -311674265088169191
+      Experiment_0: 5768626397720332758
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
