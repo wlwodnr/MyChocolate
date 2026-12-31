@@ -5,6 +5,7 @@ using MyChocolate;
 public class GameServiceManager : SingletonBase<GameServiceManager>
 {
     public MelangerService MelangerService { get; private set; }
+    public ChocolateService ChocolateService { get; private set; }
 
     protected override void Awake()
     {
@@ -13,6 +14,7 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
             return;
 
         InitMelangerService();
+        InitChocolateService();
     }
 
     private void InitMelangerService()
@@ -21,5 +23,13 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
         MelangerViewModel melangerViewModel = new MelangerViewModel(melangerModel);
 
         MelangerService = new MelangerService(melangerViewModel);
+    }
+
+    private void InitChocolateService()
+    {
+        ChocolateModel chocolateModel = new ChocolateModel();
+        ChocolateViewModel chocolateViewModel = new ChocolateViewModel(chocolateModel);
+
+        ChocolateService = new ChocolateService(chocolateViewModel, MelangerService);
     }
 }
