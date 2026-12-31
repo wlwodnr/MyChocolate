@@ -1,0 +1,105 @@
+[
+    {
+        "Id": "Cacao100",
+        "Name": "카카오 100%",
+        "BarAddress": "Chocolate/Bar/Cacao100",
+        "MoldAddress": "Chocolate/Mold/Cacao100",
+        "DropAddress": "Chocolate/Drop/Cacao100",
+        "Tolerance": 0.15,
+        "Recipe": [
+            {
+                "IngredientId": "CacaoNibs",
+                "Amount": 5
+            }
+        ]
+    },
+    {
+        "Id": "Dark",
+        "Name": "다크",
+        "BarAddress": "Chocolate/Bar/Dark",
+        "MoldAddress": "Chocolate/Mold/Dark",
+        "DropAddress": "Chocolate/Drop/Dark",
+        "Tolerance": 0.15,
+        "Recipe": [
+            {
+                "IngredientId": "CacaoNibs",
+                "Amount": 3
+            },
+            {
+                "IngredientId": "Sugar",
+                "Amount": 2
+            }
+        ]
+    },
+    {
+        "Id": "Couverture",
+        "Name": "커버춰 다크",
+        "BarAddress": "Chocolate/Bar/Couverture",
+        "MoldAddress": "Chocolate/Mold/Couverture",
+        "DropAddress": "Chocolate/Drop/Couverture",
+        "Tolerance": 0.15,
+        "Recipe": [
+            {
+                "IngredientId": "CacaoNibs",
+                "Amount": 3
+            },
+            {
+                "IngredientId": "CocoaButter",
+                "Amount": 1
+            },
+            {
+                "IngredientId": "Sugar",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "Id": "SemiSweet",
+        "Name": "세미스위트",
+        "BarAddress": "Chocolate/Bar/SemiSweet",
+        "MoldAddress": "Chocolate/Mold/SemiSweet",
+        "DropAddress": "Chocolate/Drop/SemiSweet",
+        "Tolerance": 0.15,
+        "Recipe": [
+            {
+                "IngredientId": "CacaoNibs",
+                "Amount": 2
+            },
+            {
+                "IngredientId": "CocoaButter",
+                "Amount": 1
+            },
+            {
+                "IngredientId": "Sugar",
+                "Amount": 2
+            }
+        ]
+    },
+    {
+        "Id": "White",
+        "Name": "화이트",
+        "BarAddress": "Chocolate/Bar/White",
+        "MoldAddress": "Chocolate/Mold/White",
+        "DropAddress": "Chocolate/Drop/White",
+        "Tolerance": 0.15,
+        "Recipe": [
+            {
+                "IngredientId": "CocoaButter",
+                "Amount": 2
+            },
+            {
+                "IngredientId": "Sugar",
+                "Amount": 3
+            }
+        ]
+    },
+    {
+        "Id": "Experiment",
+        "Name": "실험작",
+        "BarAddress": "Chocolate/Bar/Experiment",
+        "MoldAddress": "Chocolate/Mold/Experiment",
+        "DropAddress": "Chocolate/Drop/Experiment",
+        "Tolerance": 0,
+        "Recipe": []
+    }
+]
