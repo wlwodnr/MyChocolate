@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.ComponentModel;
+using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -14,6 +15,7 @@ namespace MyChocolate
         [SerializeField] private UIButton Button_Play;
         [SerializeField] private UIButton Button_Speed;
         [SerializeField] private UIButton Button_Reset;
+        [SerializeField] private UIButton Button_Shop;
         [SerializeField] private TextMeshProUGUI Text_Status;
         [SerializeField] private TextMeshProUGUI Text_Play;
         [SerializeField] private TextMeshProUGUI Text_Speed;
@@ -66,6 +68,7 @@ namespace MyChocolate
             Button_Play.BindOnClickButtonEvent(OnClickPlay);
             Button_Speed.BindOnClickButtonEvent(OnClickSpeed);
             Button_Reset.BindOnClickButtonEvent(OnClickReset);
+            Button_Shop.BindOnClickButtonEvent(OnClickShop);
             Mold_Chocolate.OnLandChocolate += OnLandChocolate;
             _viewModel.PropertyChanged += OnPropertyChanged;
         }
@@ -78,6 +81,7 @@ namespace MyChocolate
             Button_Play.UnBindOnClickButtonEvent(OnClickPlay);
             Button_Speed.UnBindOnClickButtonEvent(OnClickSpeed);
             Button_Reset.UnBindOnClickButtonEvent(OnClickReset);
+            Button_Shop.UnBindOnClickButtonEvent(OnClickShop);
             Mold_Chocolate.OnLandChocolate -= OnLandChocolate;
             _viewModel.PropertyChanged -= OnPropertyChanged;
         }
@@ -95,6 +99,11 @@ namespace MyChocolate
         private void OnClickReset()
         {
             _service.ResetGrinding();
+        }
+
+        private void OnClickShop()
+        {
+            UIManager.Instance.MoveToShop().Forget();
         }
 
         // 간판에 완성된 초콜릿의 이름을 잠시 보여 준 뒤 멜란저 상태로 되돌린다.
