@@ -56,6 +56,12 @@ namespace MyChocolate
             ViewModel.GrindIngredients(deltaTime * ViewModel.Speed);
         }
 
+        /// <summary>완성된 내용물을 1만큼 퍼낸다. 아직 덜 갈렸거나 비어 있으면 false를 반환한다.</summary>
+        public bool PourChocolate()
+        {
+            return ViewModel.PourChocolate();
+        }
+
         /// <summary>재료를 비우고 처음 프레임의 대기 상태와 기본 배속으로 복원한다.</summary>
         public void ResetGrinding()
         {

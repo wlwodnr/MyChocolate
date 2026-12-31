@@ -4,6 +4,9 @@ namespace MyChocolate
 {
     public sealed class MelangerViewModel : System.ComponentModel.INotifyPropertyChanged
     {
+        // 앞에 있는 재료일수록 섞었을 때 바탕이 된다.
+        private static readonly string[] MainIngredientOrder = { "CacaoNibs", "CocoaButter", "Sugar" };
+
         private readonly MelangerModel _model;
 
         public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
@@ -17,13 +20,43 @@ namespace MyChocolate
         {
             get
             {
-                int total = 0;
+                float total = 0f;
                 foreach (MixedIngredient ingredient in _model.Ingredients)
                 {
                     total += ingredient.Amount;
                 }
 
-                return total;
+                return (int)System.Math.Round(total);
+            }
+        }
+
+        /// <summary>섞인 재료의 바탕이 되는 재료의 Id. 비어 있으면 null이다.</summary>
+        public string MainIngredientId
+        {
+            get
+            {
+                foreach (string id in MainIngredientOrder)
+                {
+                    if (GetIngredient(id) != null)
+                        return id;
+                }
+
+                return null;
+            }
+        }
+
+        /// <summary>들어 있는 재료가 모두 묽어져 초콜릿을 만들 수 있는지 여부.</summary>
+        public bool IsFinished
+        {
+            get
+            {
+                foreach (MixedIngredient ingredient in _model.Ingredients)
+                {
+                    if (ingredient.Stage != GrindStage.Liquid)
+                        return false;
+                }
+
+                return _model.Ingredients.Count > 0;
             }
         }
 
@@ -105,6 +138,25 @@ namespace MyChocolate
                 OnPropertyChanged(nameof(Ingredients));
             }
             return isStageChanged;
+        }
+
+        /// <summary>완성된 내용물을 1만큼 퍼낸다. 재료의 비율은 그대로 유지한다.</summary>
+        internal bool PourChocolate()
+        {
+            if (!IsFinished)
+                return false;
+
+            int total = TotalAmount;
+            if (total <= 1)
+                return ClearIngredients();
+
+            foreach (MixedIngredient ingredient in _model.Ingredients)
+            {
+                ingredient.Amount *= (total - 1f) / total;
+            }
+
+            OnPropertyChanged(nameof(Ingredients));
+            return true;
         }
 
         internal bool ClearIngredients()
