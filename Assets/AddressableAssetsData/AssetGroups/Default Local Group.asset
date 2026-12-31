@@ -21,6 +21,18 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 0b65052a07ae37b40a9bb5b68312321e
+    m_Address: Chocolate/Drop/Cacao100
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 1af747377ab42314589018c4d3f15f6a
+    m_Address: Chocolate/Bar/White
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 1f7c52b6f757c7c4784f4e4a3ec8726d
     m_Address: Ingredient/CocoaPowder
     m_ReadOnly: 0
@@ -29,6 +41,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: 248ca6c3fd59e8241babfffeb568761f
     m_Address: Ingredient/Vanilla
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 2597514f9b79d344bb27caa357c96c45
+    m_Address: Chocolate/Mold/Dark
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -45,8 +63,26 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 450fbd516b5f10643ad1a51f06741a3f
+    m_Address: Chocolate/Bar/Experiment
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 45843daef4375754895d7b68d0f40515
     m_Address: Ingredient/Strawberry
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 54917b6c52dc55e42951387b8be17885
+    m_Address: Chocolate/Drop/Dark
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 57e02e84de3f2964f98cf0249ebaea93
+    m_Address: Chocolate/Bar/Dark
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -75,14 +111,38 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 71cf6fb510c7f7a449034dba2efd5c7d
+    m_Address: Chocolate/Drop/SemiSweet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 7329580af7abd2847aa8077211c350f3
     m_Address: Ingredient/Mint
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 7a5092dcf26457d4891d97596609a547
+    m_Address: Chocolate/Mold/Cacao100
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7c43b5f77d9c39d4fa2f79eee73d7a76
+    m_Address: Chocolate/Drop/Experiment
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 7fec94e97d38d374aa5e5bffa9a38c74
     m_Address: Ingredient/MilkPowder
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 901dc91bfb4852d4a8db6687624e58a4
+    m_Address: Chocolate/Drop/White
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -111,6 +171,36 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: a8913bb9b41410c418a9f3a947faaecc
+    m_Address: Chocolate/Bar/Cacao100
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: b48a34b9b0bbbea4cb250a13f97cf228
+    m_Address: Chocolate/Bar/Couverture
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: b7407379f4a0dcb419b7f955468574ab
+    m_Address: Chocolate/Drop/Couverture
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: c81507c37c5b5a0449952498fd5bfd4d
+    m_Address: Chocolate/Mold/White
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: cf50399b32427b74b84342f66f4bdfea
+    m_Address: Chocolate/Bar/SemiSweet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d066017f7e002d6468faed75cf00ddac
     m_Address: Ingredient/CacaoNibs
     m_ReadOnly: 0
@@ -125,6 +215,24 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: d9c4c23b70a0bd34da8a7b307ad01820
     m_Address: Ingredient/CacaoPodCut
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: eada6df19ecf6f8419cf7e02f7aeab7f
+    m_Address: Chocolate/Mold/SemiSweet
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ef4f92a71466bd2459fd1502f4b87000
+    m_Address: Chocolate/Mold/Experiment
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f4de112e2761c7f4c9841ceb1531f2ea
+    m_Address: Chocolate/Mold/Couverture
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

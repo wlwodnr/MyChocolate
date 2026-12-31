@@ -208,6 +208,7 @@ MonoBehaviour:
   - {fileID: 5818722111247983529}
   - {fileID: 6269639110742129797}
   Mold_Chocolate: {fileID: 13516715813972261}
+  _chocolateNameTime: 1.5
 --- !u!1 &1372533914217300310
 GameObject:
   m_ObjectHideFlags: 0
@@ -350,7 +351,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -426,7 +427,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: dab90923639cc8e42a415d35b9f2cee1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 54917b6c52dc55e42951387b8be17885, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1080,7 +1081,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1156,7 +1157,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1232,7 +1233,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2076,7 +2077,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2152,7 +2153,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2582,7 +2583,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 57e02e84de3f2964f98cf0249ebaea93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2808,19 +2809,6 @@ MonoBehaviour:
   Text_Count: {fileID: 4360306009986018318}
   Sprite_Empty: {fileID: 21300000, guid: facd387456534c94db1aab3e0ca01718, type: 3}
   Sprite_Ready: {fileID: 21300000, guid: d1046b24041db8b4886514eb4adf0b57, type: 3}
-  List_Skin:
-  - IngredientId: CacaoNibs
-    Sprite_Mold: {fileID: 21300000, guid: cccf86cfe3793924aadd70d5a8c63e61, type: 3}
-    Sprite_Drop: {fileID: 21300000, guid: dab90923639cc8e42a415d35b9f2cee1, type: 3}
-    Sprite_Chocolate: {fileID: 21300000, guid: 1b6ad0ae20fc02a448260619638108b7, type: 3}
-  - IngredientId: CocoaButter
-    Sprite_Mold: {fileID: 21300000, guid: 03ec57e85b2995740a84d55a48e7ba7b, type: 3}
-    Sprite_Drop: {fileID: 21300000, guid: 0b672f0cb99a995419d2b9e56b624c34, type: 3}
-    Sprite_Chocolate: {fileID: 21300000, guid: 433c6441402746b449804540e4a74ada, type: 3}
-  - IngredientId: Sugar
-    Sprite_Mold: {fileID: 21300000, guid: bc9c516603ba1c548b2717e807ebb651, type: 3}
-    Sprite_Drop: {fileID: 21300000, guid: 2bfe7f949a0030745b81c9ca42068e1a, type: 3}
-    Sprite_Chocolate: {fileID: 21300000, guid: d499be8472ce2694faf1999b34a2fda7, type: 3}
   _pourPosition: {x: -136, y: 84}
   _pourHeight: 120
   _pourTime: 0.4
