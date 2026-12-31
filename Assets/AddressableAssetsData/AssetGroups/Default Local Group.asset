@@ -21,6 +21,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 06b0d03280d1b1041ba4ca7ca27bf486
+    m_Address: UI/BackgroundUI/ShopBackground
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 0b65052a07ae37b40a9bb5b68312321e
     m_Address: Chocolate/Drop/Cacao100
     m_ReadOnly: 0
@@ -173,6 +179,12 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: a8913bb9b41410c418a9f3a947faaecc
     m_Address: Chocolate/Bar/Cacao100
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a9f96449b43b9b647bf2c7f95c2d369c
+    m_Address: UI/MainUI/ShopView
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
