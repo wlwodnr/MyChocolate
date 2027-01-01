@@ -1,5 +1,7 @@
+using System.ComponentModel;
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -16,6 +18,11 @@ namespace MyChocolate
         [SerializeField] private Image Image_Flying;
         // 아래쪽 변이 초콜릿 표면에 놓인 마스크. 이 선보다 내려간 부분은 보이지 않는다.
         [SerializeField] private RectTransform Transform_Bowl;
+        // 재료를 클릭할 수 있을 때 그림에 입히는 테두리 머티리얼.
+        [SerializeField] private Material Material_Interact;
+        [SerializeField] private TextMeshProUGUI Text_Price;
+        [SerializeField] private Color _priceColor;
+        [SerializeField] private Color _lackColor;
         [SerializeField] private string _ingredientId;
         [SerializeField] private float _jumpHeight = 200f;
         [SerializeField] private float _jumpTime = 0.6f;
@@ -24,12 +31,23 @@ namespace MyChocolate
         private MelangerService _service;
         private ResourceManager _resources;
         private string _iconAddress;
+        private MoneyService _moneyService;
+        private IngredientData _data;
         private Sequence _motion;
 
-        /// <summary>재료가 멜란저에 들어갔을 때 기록할 서비스를 연결한다.</summary>
-        public void Init(MelangerService service)
+        /// <summary>재료를 기록할 서비스와 값을 치를 서비스를 연결한다. 해금하지 않은 재료는 가격표까지 함께 숨긴다.</summary>
+        public void Init(MelangerService service, MoneyService moneyService)
         {
+            // 다시 보이면 OnEnable이 먼저 구독하므로, 숨김 여부를 정한 뒤 구독을 새로 연결한다.
+            gameObject.SetActive(service.IsUnlockedIngredient(_ingredientId));
+            UnBind();
             _service = service;
+            _moneyService = moneyService;
+            if (isActiveAndEnabled)
+            {
+                Bind();
+                UpdateView();
+            }
         }
 
         private void Start()
@@ -39,14 +57,27 @@ namespace MyChocolate
 
         private void OnEnable()
         {
-            Button_Ingredient.BindOnClickButtonEvent(OnClickIngredient);
+            if (_service == null)
+            {
+                return;
+            }
+
+            Bind();
+            UpdateView();
         }
 
         private void OnDisable()
         {
-            Button_Ingredient.UnBindOnClickButtonEvent(OnClickIngredient);
+            UnBind();
+            if (_motion == null)
+            {
+                return;
+            }
+
+            // 멜란저에 닿기 전에 화면이 닫히면 재료가 들어가지 않으므로 값을 돌려준다.
             _motion.Kill();
             EndMotion();
+            _moneyService.EarnMoney(_data.Price);
         }
 
         private void OnDestroy()
@@ -55,6 +86,25 @@ namespace MyChocolate
             {
                 _resources.Release(_iconAddress);
             }
+        }
+
+        private void Bind()
+        {
+            Button_Ingredient.BindOnClickButtonEvent(OnClickIngredient);
+            _moneyService.ViewModel.PropertyChanged += OnPropertyChanged;
+            _service.ViewModel.PropertyChanged += OnPropertyChanged;
+        }
+
+        private void UnBind()
+        {
+            if (_service == null)
+            {
+                return;
+            }
+
+            Button_Ingredient.UnBindOnClickButtonEvent(OnClickIngredient);
+            _moneyService.ViewModel.PropertyChanged -= OnPropertyChanged;
+            _service.ViewModel.PropertyChanged -= OnPropertyChanged;
         }
 
         private async UniTask LoadIcon()
@@ -70,7 +120,9 @@ namespace MyChocolate
             ResourceManager resources = ResourceManager.Instance;
             Sprite icon = await resources.LoadAsset<Sprite>(data.IconAddress);
             if (!icon)
+            {
                 return;
+            }
 
             if (token.IsCancellationRequested)
             {
@@ -86,14 +138,41 @@ namespace MyChocolate
             Image_Icon.sprite = icon;
             Image_Flying.sprite = icon;
             Image_Icon.enabled = true;
+            _data = data;
+            if (_service != null && isActiveAndEnabled)
+            {
+                UpdateView();
+            }
+        }
+
+        private void OnPropertyChanged(object sender, PropertyChangedEventArgs args)
+        {
+            UpdateView();
+        }
+
+        // 지금 클릭할 수 있는 재료에만 테두리를 표시하고, 살 수 없으면 가격의 색을 바꾼다.
+        private void UpdateView()
+        {
+            if (_data == null)
+            {
+                return;
+            }
+
+            bool canBuy = _service.CanBuyIngredient(_data);
+            Image_Icon.material = canBuy && _motion == null ? Material_Interact : null;
+            Text_Price.text = _data.Price.ToString();
+            Text_Price.color = canBuy ? _priceColor : _lackColor;
         }
 
         private void OnClickIngredient()
         {
-            if (_service == null || _motion != null)
+            if (_data == null || _motion != null || !_service.BuyIngredient(_data))
+            {
                 return;
+            }
 
             PlayMotion();
+            UpdateView();
         }
 
         private void PlayMotion()
@@ -130,6 +209,7 @@ namespace MyChocolate
         private void AddToMelanger()
         {
             EndMotion();
+            UpdateView();
             _service.AddIngredient(_ingredientId);
         }
 

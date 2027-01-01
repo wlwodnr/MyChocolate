@@ -12,117 +12,110 @@ namespace MyChocolate
         // 화면의 도트 한 칸 크기.
         private const float PixelSize = 4f;
 
-        [SerializeField] private UIButton Button_Play;
-        [SerializeField] private UIButton Button_Speed;
-        [SerializeField] private UIButton Button_Reset;
-        [SerializeField] private UIButton Button_Shop;
+        [SerializeField] private UIButton Button_RecipeBook;
         [SerializeField] private TextMeshProUGUI Text_Status;
-        [SerializeField] private TextMeshProUGUI Text_Play;
-        [SerializeField] private TextMeshProUGUI Text_Speed;
-        [SerializeField] private Sprite Sprite_Play;
-        [SerializeField] private Sprite Sprite_Pause;
         [SerializeField] private List<MelangerIngredient> List_Ingredient;
         [SerializeField] private ChocolateMold Mold_Chocolate;
-        [SerializeField] private float _chocolateNameTime = 1.5f;
+        // 완성된 초콜릿이 판에 놓인 뒤 계산대로 이동하기까지의 시간.
+        [SerializeField] private float _moveToShopTime = 1f;
+        // 재료가 모자라다는 안내를 간판에 보여 주는 시간.
+        [SerializeField] private float _lackTime = 1.5f;
 
         private MelangerService _service;
         private MelangerViewModel _viewModel;
-        private Tween _chocolateName;
+        private Tween _moveToShop;
+        private Tween _lackNotice;
 
         /// <summary>버튼이 사용할 서비스와 표시 데이터를 연결한다.</summary>
-        public void Init(MelangerService service, ChocolateService chocolateService)
+        public void Init(MelangerService service, ChocolateService chocolateService, MoneyService moneyService)
         {
             UnBind();
             _service = service;
             _viewModel = service.ViewModel;
             foreach (MelangerIngredient ingredient in List_Ingredient)
             {
-                ingredient.Init(service);
+                ingredient.Init(service, moneyService);
             }
             Mold_Chocolate.Init(service.ViewModel, chocolateService);
 
             if (isActiveAndEnabled)
             {
                 Bind();
-                UpdateView();
+                UpdateState();
             }
         }
 
         private void OnEnable()
         {
             if (_viewModel == null)
+            {
                 return;
+            }
 
             Bind();
-            UpdateView();
+            UpdateState();
         }
 
         private void OnDisable()
         {
             UnBind();
-            _chocolateName.Kill();
+            _moveToShop.Kill();
+            _lackNotice.Kill();
         }
 
         private void Bind()
         {
-            Button_Play.BindOnClickButtonEvent(OnClickPlay);
-            Button_Speed.BindOnClickButtonEvent(OnClickSpeed);
-            Button_Reset.BindOnClickButtonEvent(OnClickReset);
-            Button_Shop.BindOnClickButtonEvent(OnClickShop);
+            Button_RecipeBook.BindOnClickButtonEvent(OnClickRecipeBook);
             Mold_Chocolate.OnLandChocolate += OnLandChocolate;
+            Mold_Chocolate.OnLackIngredient += OnLackIngredient;
             _viewModel.PropertyChanged += OnPropertyChanged;
         }
 
         private void UnBind()
         {
             if (_viewModel == null)
+            {
                 return;
+            }
 
-            Button_Play.UnBindOnClickButtonEvent(OnClickPlay);
-            Button_Speed.UnBindOnClickButtonEvent(OnClickSpeed);
-            Button_Reset.UnBindOnClickButtonEvent(OnClickReset);
-            Button_Shop.UnBindOnClickButtonEvent(OnClickShop);
+            Button_RecipeBook.UnBindOnClickButtonEvent(OnClickRecipeBook);
             Mold_Chocolate.OnLandChocolate -= OnLandChocolate;
+            Mold_Chocolate.OnLackIngredient -= OnLackIngredient;
             _viewModel.PropertyChanged -= OnPropertyChanged;
         }
 
-        private void OnClickPlay()
+        private void OnClickRecipeBook()
         {
-            _service.ToggleGrinding();
+            GameServiceManager services = GameServiceManager.Instance;
+            UIManager.Instance.OpenRecipeBookUI(services.OrderService, services.RecipeService).Forget();
         }
 
-        private void OnClickSpeed()
-        {
-            _service.CycleSpeed();
-        }
-
-        private void OnClickReset()
-        {
-            _service.ResetGrinding();
-        }
-
-        private void OnClickShop()
+        private void MoveToShop()
         {
             UIManager.Instance.MoveToShop().Forget();
         }
 
-        // 간판에 완성된 초콜릿의 이름을 잠시 보여 준 뒤 멜란저 상태로 되돌린다.
+        // 간판에 완성된 초콜릿의 이름을 보여 준 뒤 손님이 기다리는 계산대로 이동한다.
         private void OnLandChocolate(string chocolateId)
         {
             ChocolateData data = GameDataManager.Instance.GetData<ChocolateData>(chocolateId);
+            _lackNotice.Kill();
             ShowStatus(data.Name + " 완성");
-            _chocolateName.Kill();
-            _chocolateName = DOVirtual.DelayedCall(_chocolateNameTime, UpdateState, false);
+            _moveToShop.Kill();
+            _moveToShop = DOVirtual.DelayedCall(_moveToShopTime, MoveToShop, false);
+        }
+
+        // 몇 개를 더 넣어야 하는지 간판에 잠시 보여 준 뒤 멜란저 상태로 되돌린다.
+        private void OnLackIngredient()
+        {
+            ShowStatus($"재료 부족  {_viewModel.TotalAmount}/{ChocolateService.MinIngredientAmount}");
+            _lackNotice.Kill();
+            _lackNotice = DOVirtual.DelayedCall(_lackTime, UpdateState, false);
         }
 
         private void OnPropertyChanged(object sender, PropertyChangedEventArgs args)
         {
-            // 배속 변경으로 상태 문구나 재생 버튼까지 다시 그리지 않는다.
-            if (args.PropertyName == nameof(MelangerViewModel.Speed))
-            {
-                UpdateSpeed();
-            }
-            else if (args.PropertyName == nameof(MelangerViewModel.State))
+            if (args.PropertyName == nameof(MelangerViewModel.State))
             {
                 UpdateState();
             }
@@ -142,23 +135,9 @@ namespace MyChocolate
             Text_Status.margin = new Vector4(-offset * 2f, 0f, 0f, 0f);
         }
 
-        private void UpdateView()
-        {
-            UpdateState();
-            UpdateSpeed();
-        }
-
-        private void UpdateSpeed()
-        {
-            Text_Speed.text = _viewModel.Speed.ToString("0.#", System.Globalization.CultureInfo.InvariantCulture) + "배속";
-        }
-
         private void UpdateState()
         {
-            bool running = _viewModel.State == MelangerState.Running;
             ShowStatus("멜란저  ·  " + _viewModel.State.Label);
-            Text_Play.text = running ? "일시 정지" : _viewModel.State == MelangerState.Paused ? "재개" : "시작";
-            Button_Play.ChangeButtonImage(running ? Sprite_Pause : Sprite_Play);
         }
     }
 }

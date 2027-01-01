@@ -58,6 +58,9 @@ namespace MyChocolate
         // 완성된 초콜릿이 판에 놓였을 때 ChocolateData의 Id를 알린다.
         public event Action<string> OnLandChocolate;
 
+        // 재료가 모자란 채로 몰드를 클릭했을 때 알린다.
+        public event Action OnLackIngredient;
+
         /// <summary>완성 여부를 확인할 멜란저와 초콜릿을 만들 서비스를 연결한다.</summary>
         public void Init(MelangerViewModel melangerViewModel, ChocolateService service)
         {
@@ -180,10 +183,19 @@ namespace MyChocolate
 
         private void OnClickMold()
         {
-            if (!_isLoaded || _motion != null || !_service.MakeChocolate())
+            if (!_isLoaded || _motion != null)
                 return;
 
-            PlayMotion();
+            if (!_service.HasEnoughIngredients)
+            {
+                OnLackIngredient?.Invoke();
+                return;
+            }
+
+            if (_service.MakeChocolate())
+            {
+                PlayMotion();
+            }
         }
 
         // 초콜릿은 이미 기록했으므로 움직임이 중간에 끊겨도 개수는 유지된다.
@@ -274,7 +286,7 @@ namespace MyChocolate
 
         private void UpdateMold()
         {
-            Image_Mold.sprite = _melangerViewModel.IsFinished ? Sprite_Ready : Sprite_Empty;
+            Image_Mold.sprite = _service.CanMakeChocolate ? Sprite_Ready : Sprite_Empty;
         }
 
         private void UpdateChocolates()
