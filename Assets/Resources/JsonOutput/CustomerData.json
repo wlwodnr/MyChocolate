@@ -1,0 +1,13 @@
+[
+    {
+        "Id": "Child",
+        "Name": "어린아이",
+        "IdleAddress": "Customer/Child/Idle",
+        "BlinkAddress": "Customer/Child/Blink",
+        "HappyAddress": "Customer/Child/Happy",
+        "SadAddress": "Customer/Child/Sad",
+        "SulkyAddress": "Customer/Child/Sulky",
+        "HappyText": "우와, 이거예요!",
+        "SadText": "이게 아닌데..."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "Id": "ChildWhite",
+        "CustomerId": "Child",
+        "Text": "하얗고 달콤한\n초콜릿 주세요!",
+        "DetailText": "쓴맛은 하나도 없는\n하얀 초콜릿이요!",
+        "ChocolateId": "White",
+        "Reward": 35,
+        "FailReward": 20
+    },
+    {
+        "Id": "ChildMilk",
+        "CustomerId": "Child",
+        "Text": "부드럽고 달콤한\n초콜릿 주세요!",
+        "DetailText": "우유가 들어간\n갈색 초콜릿이요!",
+        "ChocolateId": "Milk",
+        "Reward": 45,
+        "FailReward": 20
+    },
+    {
+        "Id": "ChildDark",
+        "CustomerId": "Child",
+        "Text": "아빠 드릴 거예요.\n쌉쌀한 걸로 주세요!",
+        "DetailText": "단맛보다 쓴맛이\n조금 더 강한 거요!",
+        "ChocolateId": "Dark",
+        "Reward": 60,
+        "FailReward": 20
+    },
+    {
+        "Id": "ChildCacao100",
+        "CustomerId": "Child",
+        "Text": "할아버지가 단맛은\n전혀 싫으시대요.",
+        "DetailText": "설탕은 하나도 안\n들어간 거래요.",
+        "ChocolateId": "Cacao100",
+        "Reward": 80,
+        "FailReward": 20
+    }
+]
