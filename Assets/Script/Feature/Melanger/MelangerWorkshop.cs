@@ -84,7 +84,8 @@ namespace MyChocolate
             _resources = ResourceManager.Instance;
             _screens = UIManager.Instance;
             GameServiceManager services = GameServiceManager.Instance;
-            if (!_resources || !_screens || !services)
+            SaveManager saveManager = SaveManager.Instance;
+            if (!_resources || !_screens || !services || !saveManager)
             {
                 Debug.LogError("[MelangerWorkshop] 공용 매니저 연결을 확인하세요.");
                 return;
@@ -94,6 +95,11 @@ namespace MyChocolate
             _dayService = services.DayService;
             _dayService.ViewModel.PropertyChanged += OnPropertyChanged;
             _orderService = services.OrderService;
+
+            // 날짜에 따라 해금한 레시피와 주문이 달라지므로 첫 손님을 부르기 전에 불러온다.
+            SaveData saveData = saveManager.LoadGame();
+            services.MoneyService.LoadMoney(saveData.Money);
+            _dayService.LoadDay(saveData.Day);
             _orderService.CallNextOrder();
             var token = destroyCancellationToken;
             await _screens.OpenMoneyUI(services.MoneyService);
