@@ -25,5 +25,15 @@ namespace MyChocolate
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Chocolates)));
             return true;
         }
+
+        internal bool RemoveLastChocolate()
+        {
+            if (_model.Chocolates.Count == 0)
+                return false;
+
+            _model.Chocolates.RemoveAt(_model.Chocolates.Count - 1);
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Chocolates)));
+            return true;
+        }
     }
 }
