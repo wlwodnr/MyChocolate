@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e65b5ae6d7321ac4f984239404360466
+guid: 22078334c462bb8498eef10f464d2955
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7642295146700336583
-    second: ButtonWorkshop_0
+      213: -1532032110127293641
+    second: ChildSad_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -180,13 +180,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ButtonWorkshop_0
+      name: ChildSad_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 7
         y: 0
-        width: 52
-        height: 34
+        width: 49
+        height: 68
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,8 +195,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9321c300e0d11f590800000000000000
-      internalID: -7642295146700336583
+      spriteID: 73bde53b9e02dbae0800000000000000
+      internalID: -1532032110127293641
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ButtonWorkshop_0: -7642295146700336583
+      ChildSad_0: -1532032110127293641
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

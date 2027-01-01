@@ -1,0 +1,1204 @@
+fileFormatVersion: 2
+guid: 78d900c0886c4bf78d2987c33302dec9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3063933089776880884
+    second: MilkPool_0
+  - first:
+      213: -8996087020651657247
+    second: MilkPool_1
+  - first:
+      213: 183873148142879149
+    second: MilkPool_2
+  - first:
+      213: 6761983494312800897
+    second: MilkPool_3
+  - first:
+      213: -8156474699087126510
+    second: MilkPool_4
+  - first:
+      213: -3977573317873447803
+    second: MilkPool_5
+  - first:
+      213: -3395797065923956266
+    second: MilkPool_6
+  - first:
+      213: 8646030441937030178
+    second: MilkPool_7
+  - first:
+      213: -473140519712643640
+    second: MilkPool_8
+  - first:
+      213: 7220458918143696022
+    second: MilkPool_9
+  - first:
+      213: 2184385320636315637
+    second: MilkPool_10
+  - first:
+      213: -6737736407938383461
+    second: MilkPool_11
+  - first:
+      213: 6323496893382191891
+    second: MilkPool_12
+  - first:
+      213: -6070430032557436282
+    second: MilkPool_13
+  - first:
+      213: -4526126677445366934
+    second: MilkPool_14
+  - first:
+      213: -7875524594448603097
+    second: MilkPool_15
+  - first:
+      213: -8960888064606834593
+    second: MilkPool_16
+  - first:
+      213: 7910507726682169085
+    second: MilkPool_17
+  - first:
+      213: -6064148691367994464
+    second: MilkPool_18
+  - first:
+      213: 6316206010936865393
+    second: MilkPool_19
+  - first:
+      213: -7881800458301245111
+    second: MilkPool_20
+  - first:
+      213: -9039405344034203009
+    second: MilkPool_21
+  - first:
+      213: -8293784033331357127
+    second: MilkPool_22
+  - first:
+      213: -5248466567048198386
+    second: MilkPool_23
+  - first:
+      213: -6494668595109225957
+    second: MilkPool_24
+  - first:
+      213: -8486300274255687177
+    second: MilkPool_25
+  - first:
+      213: 5899529491763623983
+    second: MilkPool_26
+  - first:
+      213: 7613018026967783454
+    second: MilkPool_27
+  - first:
+      213: -5997759987517448531
+    second: MilkPool_28
+  - first:
+      213: -6717339819582523074
+    second: MilkPool_29
+  - first:
+      213: 6594220684083035700
+    second: MilkPool_30
+  - first:
+      213: 8210284853943594426
+    second: MilkPool_31
+  - first:
+      213: 1382311766340002190
+    second: MilkPool_32
+  - first:
+      213: 8188260099120191179
+    second: MilkPool_33
+  - first:
+      213: 6553282438848956608
+    second: MilkPool_34
+  - first:
+      213: 1584749809534547852
+    second: MilkPool_35
+  - first:
+      213: -925189626194456965
+    second: MilkPool_36
+  - first:
+      213: -8988461427797194428
+    second: MilkPool_37
+  - first:
+      213: 1841414311626006685
+    second: MilkPool_38
+  - first:
+      213: 8078545188609095711
+    second: MilkPool_39
+  - first:
+      213: 3477759380260003980
+    second: MilkPool_40
+  - first:
+      213: -8129341878076693156
+    second: MilkPool_41
+  - first:
+      213: 3573092669617499861
+    second: MilkPool_42
+  - first:
+      213: 1775265833183259954
+    second: MilkPool_43
+  - first:
+      213: -8104078954407620984
+    second: MilkPool_44
+  - first:
+      213: -1982200846236404322
+    second: MilkPool_45
+  - first:
+      213: -8689545729801416712
+    second: MilkPool_46
+  - first:
+      213: 6289741801575306684
+    second: MilkPool_47
+  - first:
+      213: 4451099604474852561
+    second: MilkPool_48
+  - first:
+      213: -8296073264472081399
+    second: MilkPool_49
+  - first:
+      213: -7525482292924802461
+    second: MilkPool_50
+  - first:
+      213: 4705980754467034029
+    second: MilkPool_51
+  - first:
+      213: 2547613973014330390
+    second: MilkPool_52
+  - first:
+      213: -6034894177891686017
+    second: MilkPool_53
+  - first:
+      213: 7822791389195165023
+    second: MilkPool_54
+  - first:
+      213: 3132461819921944655
+    second: MilkPool_55
+  - first:
+      213: -2855031272239853944
+    second: MilkPool_56
+  - first:
+      213: -5796396229129688609
+    second: MilkPool_57
+  - first:
+      213: 6704223661616388249
+    second: MilkPool_58
+  - first:
+      213: -1060116290661099585
+    second: MilkPool_59
+  - first:
+      213: -3757253393855183486
+    second: MilkPool_60
+  - first:
+      213: -4093410668017482364
+    second: MilkPool_61
+  - first:
+      213: -5320617736500785539
+    second: MilkPool_62
+  - first:
+      213: 5907910557571915132
+    second: MilkPool_63
+  - first:
+      213: -5751589771411776957
+    second: MilkPool_64
+  - first:
+      213: -3106918738542476924
+    second: MilkPool_65
+  - first:
+      213: 3293598268078671222
+    second: MilkPool_66
+  - first:
+      213: 7765638153204477845
+    second: MilkPool_67
+  - first:
+      213: -4853946116902004304
+    second: MilkPool_68
+  - first:
+      213: -6194117318011448071
+    second: MilkPool_69
+  - first:
+      213: -4387051528761890009
+    second: MilkPool_70
+  - first:
+      213: -6157361855783637843
+    second: MilkPool_71
+  - first:
+      213: -5913602418296271218
+    second: MilkPool_72
+  - first:
+      213: -905740846730691019
+    second: MilkPool_73
+  - first:
+      213: -3860792487253389649
+    second: MilkPool_74
+  - first:
+      213: 1581594706008164164
+    second: MilkPool_75
+  - first:
+      213: 8861229260761336031
+    second: MilkPool_76
+  - first:
+      213: -6052524778499885683
+    second: MilkPool_77
+  - first:
+      213: 7209068079138466125
+    second: MilkPool_78
+  - first:
+      213: -4159441876677215328
+    second: MilkPool_79
+  - first:
+      213: 8199947004780790160
+    second: MilkPool_80
+  - first:
+      213: 1780742697447448052
+    second: MilkPool_81
+  - first:
+      213: -1991058436386190089
+    second: MilkPool_82
+  - first:
+      213: 1429561532822252586
+    second: MilkPool_83
+  - first:
+      213: 7148734184356603620
+    second: MilkPool_84
+  - first:
+      213: 1803955600555849016
+    second: MilkPool_85
+  - first:
+      213: -6990845406259503491
+    second: MilkPool_86
+  - first:
+      213: 3790736876045168364
+    second: MilkPool_87
+  - first:
+      213: -870135644784321667
+    second: MilkPool_88
+  - first:
+      213: -3283277305470202720
+    second: MilkPool_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MilkPool_Solid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145571188c9abc14cbe163e360229579
+      internalID: -1000445729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53637a4e4400621409eb9b9204ee9dae
+      internalID: 1990079917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52cd1bb90c60e140b2f159d2373aa1b
+      internalID: -627458830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5b275c86c34b2438fad05df04565ba
+      internalID: -1152606702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2c631a23e96ad4a95c765bb6b73659
+      internalID: 157715257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93654ca222598434d9e3104274df668d
+      internalID: 788833161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29074e9254ba1294aaaefc544a3892c8
+      internalID: -954789999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Solid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 120
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b6637a8b5e6354abef4879891d224f
+      internalID: -1321437604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51dd65d30a060a34bb28c0c4805bbb7b
+      internalID: 2118960006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0639ec3e05997b6469b3fff8bbe3bfb9
+      internalID: 2017908117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92edf682a3092e46aed758b59075bc7
+      internalID: -1340294177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef44ef169039d2409143a8edc5b6355
+      internalID: -329290361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2bc406408759145b1e805f4292c623
+      internalID: -197537720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dd0cc6911767d4eb9bb70a752c21f6
+      internalID: -643337692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5cbff23a96ddc8448ebde4c97050e6b
+      internalID: 1652680331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Crushed_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 80
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9320780aea5464e8c793a08e1c981d
+      internalID: -1450153428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 225ac8f0c37244646977ec7e122888bb
+      internalID: -148415399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb98130a13a9604ab6a9f79e7d99705
+      internalID: 1931570114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8446b7f5890e8c41b3ac94967db21ed
+      internalID: -1052589627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5adca603a87dc5442b3bdcf96d0dbbeb
+      internalID: -557305873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b81fda3cd1ddd547a1a3cac77c0ac41
+      internalID: -151269180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dbb66f4659518646b92f181004ec50e
+      internalID: -512868339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e93b959d74000c468bc0fd09b30683b
+      internalID: 374694865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Paste_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 40
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129a89999ebcb9941b388e0648bf67c5
+      internalID: -524466299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77853d11b1c40134f9d8366103481e6c
+      internalID: 1349331763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9ca24d02d18ecc46b463b9b17315ca5
+      internalID: 176674914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e53798c36890c741a5edeb2f31ecda5
+      internalID: -226211910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b0980ae1e897f48851e27098e3118f
+      internalID: 1316634787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 601fc50a137cae84bbc0e00f21244738
+      internalID: -1760040262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b965cbf7bc059f04cba5b97480dec12f
+      internalID: 705806032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d99ea6d18631cf4e906a0245bc113ab
+      internalID: 1534965340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MilkPool_Liquid_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 037c3e55271645c47b604af05ccea766
+      internalID: 135816588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c8006e6cf0544343bdb4c543def8a23
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MilkPool_Crushed_0: 2118960006
+      MilkPool_Crushed_1: 2017908117
+      MilkPool_Crushed_2: -1340294177
+      MilkPool_Crushed_3: -329290361
+      MilkPool_Crushed_4: -197537720
+      MilkPool_Crushed_5: -643337692
+      MilkPool_Crushed_6: 1652680331
+      MilkPool_Crushed_7: -1450153428
+      MilkPool_Liquid_0: 1349331763
+      MilkPool_Liquid_1: 176674914
+      MilkPool_Liquid_2: -226211910
+      MilkPool_Liquid_3: 1316634787
+      MilkPool_Liquid_4: -1760040262
+      MilkPool_Liquid_5: 705806032
+      MilkPool_Liquid_6: 1534965340
+      MilkPool_Liquid_7: 135816588
+      MilkPool_Paste_0: -148415399
+      MilkPool_Paste_1: 1931570114
+      MilkPool_Paste_2: -1052589627
+      MilkPool_Paste_3: -557305873
+      MilkPool_Paste_4: -151269180
+      MilkPool_Paste_5: -512868339
+      MilkPool_Paste_6: 374694865
+      MilkPool_Paste_7: -524466299
+      MilkPool_Solid_0: -1000445729
+      MilkPool_Solid_1: 1990079917
+      MilkPool_Solid_2: -627458830
+      MilkPool_Solid_3: -1152606702
+      MilkPool_Solid_4: 157715257
+      MilkPool_Solid_5: 788833161
+      MilkPool_Solid_6: -954789999
+      MilkPool_Solid_7: -1321437604
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
