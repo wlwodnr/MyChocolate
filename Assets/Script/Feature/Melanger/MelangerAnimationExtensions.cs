@@ -4,8 +4,8 @@ namespace MyChocolate
 {
     public static class MelangerAnimationExtensions
     {
-        /// <summary>일시 정지 중에는 현재 프레임을 보존하고 준비 상태에서만 처음으로 되돌린다.</summary>
-        public static void SetGrindingMotion(this Animator animator, MelangerState state, float speed)
+        /// <summary>가동 중에만 움직이고 준비 상태에서는 처음 프레임으로 되돌린다.</summary>
+        public static void SetGrindingMotion(this Animator animator, MelangerState state)
         {
             if (state == MelangerState.Ready)
             {
@@ -13,7 +13,7 @@ namespace MyChocolate
                 animator.Update(0f);
             }
 
-            animator.speed = state == MelangerState.Running ? speed : 0f;
+            animator.speed = state == MelangerState.Running ? 1f : 0f;
         }
     }
 }
