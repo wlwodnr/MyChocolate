@@ -21,7 +21,9 @@
         "Id": "CacaoNibs",
         "Name": "카카오닙스",
         "IconAddress": "Ingredient/CacaoNibs",
-        "GrindTime": 5
+        "SmallIconAddress": "Ingredient/Small/CacaoNibs",
+        "GrindTime": 5,
+        "Price": 10
     },
     {
         "Id": "CocoaMass",
@@ -33,7 +35,9 @@
         "Id": "CocoaButter",
         "Name": "카카오버터",
         "IconAddress": "Ingredient/CocoaButter",
-        "GrindTime": 5
+        "SmallIconAddress": "Ingredient/Small/CocoaButter",
+        "GrindTime": 5,
+        "Price": 5
     },
     {
         "Id": "CocoaPowder",
@@ -45,7 +49,9 @@
         "Id": "Sugar",
         "Name": "설탕",
         "IconAddress": "Ingredient/Sugar",
-        "GrindTime": 5
+        "SmallIconAddress": "Ingredient/Small/Sugar",
+        "GrindTime": 5,
+        "Price": 3
     },
     {
         "Id": "Milk",
@@ -57,7 +63,9 @@
         "Id": "MilkPowder",
         "Name": "분유",
         "IconAddress": "Ingredient/MilkPowder",
-        "GrindTime": 5
+        "SmallIconAddress": "Ingredient/Small/MilkPowder",
+        "GrindTime": 5,
+        "Price": 4
     },
     {
         "Id": "Vanilla",

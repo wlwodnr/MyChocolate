@@ -6,6 +6,9 @@
         "MoldAddress": "Chocolate/Mold/Cacao100",
         "DropAddress": "Chocolate/Drop/Cacao100",
         "Tolerance": 0.15,
+        "Bitterness": 5,
+        "Sweetness": 0,
+        "UnlockDay": 1,
         "Recipe": [
             {
                 "IngredientId": "CacaoNibs",
@@ -20,6 +23,9 @@
         "MoldAddress": "Chocolate/Mold/Dark",
         "DropAddress": "Chocolate/Drop/Dark",
         "Tolerance": 0.15,
+        "Bitterness": 3,
+        "Sweetness": 2,
+        "UnlockDay": 2,
         "Recipe": [
             {
                 "IngredientId": "CacaoNibs",
@@ -32,41 +38,26 @@
         ]
     },
     {
-        "Id": "Couverture",
-        "Name": "커버춰 다크",
-        "BarAddress": "Chocolate/Bar/Couverture",
-        "MoldAddress": "Chocolate/Mold/Couverture",
-        "DropAddress": "Chocolate/Drop/Couverture",
+        "Id": "Milk",
+        "Name": "밀크",
+        "BarAddress": "Chocolate/Bar/Milk",
+        "MoldAddress": "Chocolate/Mold/Milk",
+        "DropAddress": "Chocolate/Drop/Milk",
         "Tolerance": 0.15,
+        "Bitterness": 1,
+        "Sweetness": 4,
+        "UnlockDay": 5,
         "Recipe": [
             {
                 "IngredientId": "CacaoNibs",
-                "Amount": 3
+                "Amount": 1
             },
             {
                 "IngredientId": "CocoaButter",
                 "Amount": 1
             },
             {
-                "IngredientId": "Sugar",
-                "Amount": 1
-            }
-        ]
-    },
-    {
-        "Id": "SemiSweet",
-        "Name": "세미스위트",
-        "BarAddress": "Chocolate/Bar/SemiSweet",
-        "MoldAddress": "Chocolate/Mold/SemiSweet",
-        "DropAddress": "Chocolate/Drop/SemiSweet",
-        "Tolerance": 0.15,
-        "Recipe": [
-            {
-                "IngredientId": "CacaoNibs",
-                "Amount": 2
-            },
-            {
-                "IngredientId": "CocoaButter",
+                "IngredientId": "MilkPowder",
                 "Amount": 1
             },
             {
@@ -82,6 +73,9 @@
         "MoldAddress": "Chocolate/Mold/White",
         "DropAddress": "Chocolate/Drop/White",
         "Tolerance": 0.15,
+        "Bitterness": 0,
+        "Sweetness": 5,
+        "UnlockDay": 7,
         "Recipe": [
             {
                 "IngredientId": "CocoaButter",
@@ -100,6 +94,8 @@
         "MoldAddress": "Chocolate/Mold/Experiment",
         "DropAddress": "Chocolate/Drop/Experiment",
         "Tolerance": 0,
+        "Bitterness": 0,
+        "Sweetness": 0,
         "Recipe": []
     }
 ]
