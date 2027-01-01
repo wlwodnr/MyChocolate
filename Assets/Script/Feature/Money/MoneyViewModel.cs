@@ -18,7 +18,9 @@ namespace MyChocolate
         internal bool AddMoney(int amount)
         {
             if (amount <= 0)
+            {
                 return false;
+            }
 
             _model.Money += amount;
             OnPropertyChanged(nameof(Money));
@@ -28,9 +30,23 @@ namespace MyChocolate
         internal bool RemoveMoney(int amount)
         {
             if (amount <= 0 || amount > _model.Money)
+            {
                 return false;
+            }
 
             _model.Money -= amount;
+            OnPropertyChanged(nameof(Money));
+            return true;
+        }
+
+        internal bool LoadMoney(int money)
+        {
+            if (money < 0)
+            {
+                return false;
+            }
+
+            _model.Money = money;
             OnPropertyChanged(nameof(Money));
             return true;
         }

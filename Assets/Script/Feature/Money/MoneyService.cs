@@ -21,7 +21,9 @@ namespace MyChocolate
         {
             // 가격이 없는 재료는 재화를 쓰지 않고 사용할 수 있다.
             if (price == 0)
+            {
                 return true;
+            }
 
             return ViewModel.RemoveMoney(price);
         }
@@ -30,6 +32,12 @@ namespace MyChocolate
         public void EarnMoney(int amount)
         {
             ViewModel.AddMoney(amount);
+        }
+
+        /// <summary>저장한 재화로 되돌린다. 게임을 시작할 때 호출한다. 잘못된 값이면 false를 반환한다.</summary>
+        public bool LoadMoney(int money)
+        {
+            return ViewModel.LoadMoney(money);
         }
     }
 }

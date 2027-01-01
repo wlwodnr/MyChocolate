@@ -2,8 +2,10 @@ namespace MyChocolate
 {
     public sealed class DayModel
     {
-        // 1일차부터 시작한다.
-        public int Day { get; internal set; } = 1;
+        // 게임을 처음 시작하는 날.
+        public const int StartDay = 1;
+
+        public int Day { get; internal set; } = StartDay;
         public DayState State { get; internal set; } = DayState.Ready;
         // 남은 영업시간(초).
         public float RemainTime { get; internal set; }

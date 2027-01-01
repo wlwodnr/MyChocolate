@@ -18,6 +18,12 @@ namespace MyChocolate
             _moneyService = moneyService;
         }
 
+        /// <summary>저장한 날짜로 되돌린다. 영업을 시작하기 전에 호출한다. 이미 영업을 시작했으면 false를 반환한다.</summary>
+        public bool LoadDay(int day)
+        {
+            return ViewModel.LoadDay(day);
+        }
+
         /// <summary>오늘 영업을 시작하고 시간을 흐르게 한다. 이미 영업 중이면 false를 반환한다.</summary>
         public bool OpenShop()
         {
@@ -65,7 +71,7 @@ namespace MyChocolate
             return ViewModel.AddSale(money);
         }
 
-        /// <summary>다음 날로 넘어가 영업을 시작한다. 영업을 마치지 않았으면 false를 반환한다.</summary>
+        /// <summary>다음 날로 넘어가 진행 상태를 저장하고 영업을 시작한다. 영업을 마치지 않았으면 false를 반환한다.</summary>
         public bool StartNextDay()
         {
             if (!ViewModel.MoveToNextDay())
@@ -73,6 +79,7 @@ namespace MyChocolate
                 return false;
             }
 
+            SaveManager.Instance.SaveGame(ViewModel.Day, _moneyService.ViewModel.Money);
             return OpenShop();
         }
     }

@@ -29,6 +29,18 @@ namespace MyChocolate
             _model = model;
         }
 
+        internal bool LoadDay(int day)
+        {
+            if (day < DayModel.StartDay || State != DayState.Ready)
+            {
+                return false;
+            }
+
+            _model.Day = day;
+            OnPropertyChanged(nameof(Day));
+            return true;
+        }
+
         internal bool OpenShop(float openTime, int startMoney)
         {
             if (openTime <= 0f || State == DayState.Open || State == DayState.LastOrder)
