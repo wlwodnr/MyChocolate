@@ -46,7 +46,7 @@
         "Tolerance": 0.15,
         "Bitterness": 1,
         "Sweetness": 4,
-        "UnlockDay": 5,
+        "UnlockDay": 7,
         "Recipe": [
             {
                 "IngredientId": "CacaoNibs",
@@ -75,7 +75,7 @@
         "Tolerance": 0.15,
         "Bitterness": 0,
         "Sweetness": 5,
-        "UnlockDay": 7,
+        "UnlockDay": 5,
         "Recipe": [
             {
                 "IngredientId": "CocoaButter",
