@@ -1,4 +1,5 @@
-﻿using Cysharp.Threading.Tasks;
+﻿using System.ComponentModel;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.SceneManagement;
@@ -10,6 +11,8 @@ namespace MyChocolate
         private const string ScenePath = "Assets/Scenes/MelangerDemo.unity";
         private const string WorkshopAddress = "MelangerWorkshop";
         private MelangerService _service;
+        private DayService _dayService;
+        private OrderService _orderService;
         private ResourceManager _resources;
         private UIManager _screens;
 
@@ -25,7 +28,9 @@ namespace MyChocolate
         private static void OnLoadScene(Scene scene, LoadSceneMode mode)
         {
             if (scene.path != ScenePath)
+            {
                 return;
+            }
 
             ResourceManager resources = ResourceManager.Instance;
             if (!resources || resources.gameObject.scene != scene)
@@ -43,7 +48,9 @@ namespace MyChocolate
             // 매니저의 자식으로 생성하면 비동기 로딩 중 활성 씬이 바뀌어도 소유 씬을 유지한다.
             GameObject workshop = await resources.Instantiate(WorkshopAddress, resources.transform);
             if (!workshop)
+            {
                 return;
+            }
 
             if (token.IsCancellationRequested || !workshop.TryGetComponent<MelangerWorkshop>(out var controller))
             {
@@ -60,9 +67,16 @@ namespace MyChocolate
         private void Update()
         {
             if (_service == null)
+            {
                 return;
+            }
 
             _service.Grind(Time.deltaTime);
+            _dayService.UpdateTime(Time.deltaTime);
+            if (_dayService.ViewModel.State == DayState.LastOrder)
+            {
+                _orderService.SendWaitingCustomer();
+            }
         }
 
         private async UniTask Init()
@@ -77,15 +91,52 @@ namespace MyChocolate
             }
 
             _service = services.MelangerService;
-            await _screens.OpenMelangerUI(_service, services.ChocolateService);
+            _dayService = services.DayService;
+            _dayService.ViewModel.PropertyChanged += OnPropertyChanged;
+            _orderService = services.OrderService;
+            _orderService.CallNextOrder();
+            var token = destroyCancellationToken;
+            await _screens.OpenMoneyUI(services.MoneyService);
+            if (token.IsCancellationRequested)
+            {
+                return;
+            }
+
+            // 게임은 손님이 찾아오는 계산대에서 시작한다.
+            await _screens.MoveToShop();
+            if (token.IsCancellationRequested)
+            {
+                return;
+            }
+
+            // 계산대가 보인 뒤부터 영업시간이 흐른다.
+            _dayService.OpenShop();
+            await _screens.OpenDayUI(_dayService);
+        }
+
+        private void OnPropertyChanged(object sender, PropertyChangedEventArgs args)
+        {
+            if (args.PropertyName == nameof(DayViewModel.State) && _dayService.ViewModel.State == DayState.Closed)
+            {
+                GameServiceManager services = GameServiceManager.Instance;
+                _screens.OpenDayEndUI(_dayService.ViewModel, _orderService, services.RecipeService, services.MoneyService).Forget();
+            }
         }
 
         private void OnDestroy()
         {
+            if (_dayService != null)
+            {
+                _dayService.ViewModel.PropertyChanged -= OnPropertyChanged;
+            }
+
             if (_screens)
             {
                 _screens.CloseMelangerUI();
                 _screens.CloseShopUI();
+                _screens.CloseUI(UIRootType.MainUI, UIType.MoneyView);
+                _screens.CloseUI(UIRootType.MainUI, UIType.DayView);
+                _screens.CloseUI(UIRootType.PopupUI, UIType.DayEndView);
             }
 
             // ResourceManager.Instantiate가 소유한 Addressables 인스턴스 핸들을 반환한다.

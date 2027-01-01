@@ -4,8 +4,7 @@ namespace MyChocolate
     public sealed class MixedIngredient
     {
         public string Id { get; }
-        // 초콜릿을 퍼내면 섞인 비율대로 줄어들어 소수가 될 수 있다.
-        public float Amount { get; internal set; }
+        public int Amount { get; internal set; }
 
         // 완전히 갈리는 데 필요한 시간과 지금까지 갈린 시간(초).
         public float GrindTime { get; }
