@@ -17,8 +17,8 @@ public class SaveManager : SingletonBase<SaveManager>
         return CurrentSaveData;
     }
 
-    /// <summary>날짜와 재화를 저장한다. 날짜가 바뀔 때 호출한다. 저장하지 못하면 false를 반환한다.</summary>
-    public bool SaveGame(int day, int money)
+    /// <summary>CurrentSaveData의 값을 파일에 저장한다. 값을 바꾼 뒤 호출한다. 저장하지 못하면 false를 반환한다.</summary>
+    public bool SaveGame()
     {
         if (CurrentSaveData == null)
         {
@@ -26,8 +26,6 @@ public class SaveManager : SingletonBase<SaveManager>
             return false;
         }
 
-        CurrentSaveData.Day = day;
-        CurrentSaveData.Money = money;
         return SaveToFile(CurrentSaveData);
     }
 
