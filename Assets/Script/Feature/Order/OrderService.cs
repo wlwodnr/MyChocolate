@@ -3,26 +3,22 @@ using UnityEngine;
 
 namespace MyChocolate
 {
-    // 손님의 주문을 받고, 만든 초콜릿을 건네 보상을 받는 흐름을 관리한다.
+    // 손님의 주문을 받고, 만든 초콜릿이 주문과 맞는지에 따라 보상을 정하는 흐름을 관리한다.
     public sealed class OrderService
     {
         // 주문을 다시 물으면 손님의 만족도가 떨어져 덜 받는 재화.
         private const int AskPenalty = 5;
 
         private readonly ChocolateService _chocolateService;
-        private readonly MoneyService _moneyService;
         private readonly RecipeService _recipeService;
-        private readonly DayService _dayService;
 
         public OrderViewModel ViewModel { get; }
 
-        public OrderService(OrderViewModel viewModel, ChocolateService chocolateService, MoneyService moneyService, RecipeService recipeService, DayService dayService)
+        public OrderService(OrderViewModel viewModel, ChocolateService chocolateService, RecipeService recipeService)
         {
             ViewModel = viewModel;
             _chocolateService = chocolateService;
-            _moneyService = moneyService;
             _recipeService = recipeService;
-            _dayService = dayService;
         }
 
         /// <summary>OrderData에 적힌 순서대로, 해금한 레시피의 다음 주문을 가져온다. 마지막 주문 다음에는 처음으로 돌아간다.</summary>
@@ -37,41 +33,6 @@ namespace MyChocolate
 
             int next = (orders.IndexOf(ViewModel.Order) + 1) % orders.Count;
             ViewModel.ChangeOrder(orders[next]);
-        }
-
-        /// <summary>다음 손님을 부른다. 영업시간이 끝났으면 부르지 않고 영업을 마친다.</summary>
-        public void CallNextCustomer()
-        {
-            if (_dayService.ViewModel.IsTimeOver)
-            {
-                _dayService.CloseShop();
-                return;
-            }
-
-            CallNextOrder();
-        }
-
-        /// <summary>영업시간이 끝났을 때 아직 수락하지 않은 손님을 돌려보내고 영업을 마친다. 수락한 주문이 있으면 false를 반환한다.</summary>
-        public bool SendWaitingCustomer()
-        {
-            if (ViewModel.State != OrderState.Waiting)
-            {
-                return false;
-            }
-
-            return _dayService.CloseShop();
-        }
-
-        /// <summary>다음 날 영업을 시작하고 첫 손님을 부른다. 영업을 마치지 않았으면 false를 반환한다.</summary>
-        public bool StartNextDay()
-        {
-            if (!_dayService.StartNextDay())
-            {
-                return false;
-            }
-
-            CallNextOrder();
-            return true;
         }
 
         private List<OrderData> GetUnlockedOrders()
@@ -108,7 +69,7 @@ namespace MyChocolate
                 return false;
             }
 
-            string chocolateId = _chocolateService.TakeChocolate();
+            string chocolateId = _chocolateService.GetLastChocolateId();
             if (chocolateId == null)
             {
                 return false;
@@ -122,8 +83,11 @@ namespace MyChocolate
                 reward = Mathf.Max(0, reward - AskPenalty);
             }
 
-            _moneyService.EarnMoney(reward);
-            _dayService.AddSale(reward);
+            if (!TradeManager.Instance.SellChocolate(reward))
+            {
+                return false;
+            }
+
             return ViewModel.FinishOrder(isSatisfied, reward);
         }
     }
