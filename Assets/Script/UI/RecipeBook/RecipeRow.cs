@@ -22,8 +22,7 @@ namespace MyChocolate
         [SerializeField] private Image Image_Bitter;
         [SerializeField] private Image Image_Sweet;
 
-        private readonly List<string> _loadedAddresses = new List<string>();
-        private ResourceManager _resources;
+        private readonly SpriteLoader _spriteLoader = new SpriteLoader();
         private bool _isLoaded;
 
         /// <summary>보여 줄 레시피를 정한다. 해금하지 않았으면 해금하는 날만 보여 준다. 그림은 불러오는 대로 나타난다.</summary>
@@ -53,21 +52,12 @@ namespace MyChocolate
 
         private void OnDestroy()
         {
-            if (!_resources)
-            {
-                return;
-            }
-
-            foreach (string address in _loadedAddresses)
-            {
-                _resources.Release(address);
-            }
+            _spriteLoader.ReleaseAll();
         }
 
         private async UniTask LoadSprites(ChocolateData data)
         {
-            _resources = ResourceManager.Instance;
-            await LoadSprite(Image_Bar, data.BarAddress);
+            await ShowSprite(Image_Bar, data.BarAddress);
             if (!this)
             {
                 return;
@@ -77,7 +67,7 @@ namespace MyChocolate
             for (int i = 0; i < count; i++)
             {
                 IngredientData ingredient = GameDataManager.Instance.GetData<IngredientData>(data.Recipe[i].IngredientId);
-                await LoadSprite(List_Icon[i], ingredient.SmallIconAddress);
+                await ShowSprite(List_Icon[i], ingredient.SmallIconAddress);
                 if (!this)
                 {
                     return;
@@ -85,26 +75,14 @@ namespace MyChocolate
             }
         }
 
-        private async UniTask LoadSprite(Image image, string address)
+        private async UniTask ShowSprite(Image image, string address)
         {
-            ResourceManager resources = _resources;
-            Sprite sprite = await resources.LoadAsset<Sprite>(address);
+            Sprite sprite = await _spriteLoader.Load(address);
             if (!sprite)
             {
                 return;
             }
 
-            // 불러오는 동안 화면이 사라졌으면 OnDestroy가 이미 지나갔으므로 바로 반환한다.
-            if (!this)
-            {
-                if (resources)
-                {
-                    resources.Release(address);
-                }
-                return;
-            }
-
-            _loadedAddresses.Add(address);
             image.sprite = sprite;
             image.enabled = true;
         }

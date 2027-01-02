@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 
@@ -45,19 +46,24 @@ namespace MyChocolate
             UIManager.Instance.CloseUI(UIRootType.PopupUI, UIType.RecipeBookView);
         }
 
+        private static int GetUnlockDay(ChocolateData data)
+        {
+            return data.UnlockDay;
+        }
+
         private void UpdateOrder()
         {
             // 말풍선에서는 두 줄이지만 쪽지에는 한 줄로 적는다.
             Text_Order.text = _viewModel.Text.Replace('\n', ' ');
         }
 
-        // ChocolateData에 적힌 순서대로 줄을 채운다. 레시피가 없는 실험작은 보여 주지 않는다.
+        // 같은 날 해금되는 레시피는 기존 데이터 순서를 유지한다. 레시피가 없는 실험작은 보여 주지 않는다.
         private void ShowRecipes(RecipeService recipeService)
         {
             Text_Amount.text = $"재료 {ChocolateService.MinIngredientAmount}개 이상";
 
             int count = 0;
-            foreach (ChocolateData data in GameDataManager.Instance.GetAllData<ChocolateData>())
+            foreach (ChocolateData data in GameDataManager.Instance.GetAllData<ChocolateData>().OrderBy(GetUnlockDay))
             {
                 if (data.Recipe.Count == 0)
                 {
