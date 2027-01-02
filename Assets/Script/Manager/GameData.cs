@@ -83,3 +83,10 @@ public class RecipeIngredientData
     public string IngredientId;
     public float Amount;
 }
+
+[System.Serializable]
+public class SoundData : GameDataBase
+{
+    public string Address;
+    public int Volume;
+}
