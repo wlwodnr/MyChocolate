@@ -15,6 +15,30 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 593c15160438227448d8cb32385268f5
   m_SerializeEntries:
+  - m_GUID: 628dd37175cc4f88ac675f8b40e730d2
+    m_Address: Sound/MelangerLoop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid:
+  - m_GUID: 60ddaaf930c54929856eb33482536a87
+    m_Address: Sound/IngredientDrop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid:
+  - m_GUID: ce93871c5aa942849dfb5be8a89bb78c
+    m_Address: Sound/PowderDrop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid:
+  - m_GUID: d44bea82734948659bcfecc5f5e3a71e
+    m_Address: Sound/ButterDrop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid:
   - m_GUID: 036f688bd04ef2441a30464b3e5a4518
     m_Address: Ingredient/CocoaMass
     m_ReadOnly: 0
@@ -209,12 +233,6 @@ MonoBehaviour:
     m_FolderGuid: 
   - m_GUID: 9eda8179adeeb9d4db34d55365f40fc8
     m_Address: Ingredient/Milk
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-    m_FolderGuid: 
-  - m_GUID: a0419e33f7a0988488e9ec67914c5321
-    m_Address: MelangerWorkshop
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -1,0 +1,27 @@
+[
+  {
+    "Id": "MelangerLoop",
+    "Address": "Sound/MelangerLoop",
+    "Volume": 10
+  },
+  {
+    "Id": "IngredientDrop",
+    "Address": "Sound/IngredientDrop",
+    "Volume": 20
+  },
+  {
+    "Id": "PowderDrop",
+    "Address": "Sound/PowderDrop",
+    "Volume": 20
+  },
+  {
+    "Id": "ButterDrop",
+    "Address": "Sound/ButterDrop",
+    "Volume": 20
+  },
+  {
+    "Id": "ChocolatePour",
+    "Address": "Sound/ChocolatePour",
+    "Volume": 25
+  }
+]
