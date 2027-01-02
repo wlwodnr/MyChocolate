@@ -39,6 +39,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid:
+  - m_GUID: 2a7eba1861cf483b9b45b7dede9af0f4
+    m_Address: Sound/ChocolatePour
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid:
   - m_GUID: 036f688bd04ef2441a30464b3e5a4518
     m_Address: Ingredient/CocoaMass
     m_ReadOnly: 0

@@ -31,8 +31,7 @@ namespace MyChocolate
         [SerializeField] private float _closeEyesTime = 0.12f;
 
         private readonly Dictionary<string, CustomerSkin> _skins = new Dictionary<string, CustomerSkin>();
-        private readonly List<string> _loadedAddresses = new List<string>();
-        private ResourceManager _resources;
+        private readonly SpriteLoader _spriteLoader = new SpriteLoader();
         private bool _isLoaded;
         private string _customerId;
         private CustomerSkin _skin;
@@ -65,13 +64,7 @@ namespace MyChocolate
 
         private void OnDestroy()
         {
-            if (!_resources)
-                return;
-
-            foreach (string address in _loadedAddresses)
-            {
-                _resources.Release(address);
-            }
+            _spriteLoader.ReleaseAll();
         }
 
         /// <summary>서 있던 손님을 내보내고 새 손님을 부른다. 도착하면 OnArriveCustomer로 알린다.</summary>
@@ -110,15 +103,14 @@ namespace MyChocolate
         private async UniTask LoadSkins()
         {
             var token = destroyCancellationToken;
-            _resources = ResourceManager.Instance;
             foreach (CustomerData data in GameDataManager.Instance.GetAllData<CustomerData>())
             {
                 CustomerSkin skin = new CustomerSkin();
-                skin.Sprite_Idle = await LoadSprite(data.IdleAddress);
-                skin.Sprite_Blink = await LoadSprite(data.BlinkAddress);
-                skin.Sprite_Happy = await LoadSprite(data.HappyAddress);
-                skin.Sprite_Sad = await LoadSprite(data.SadAddress);
-                skin.Sprite_Sulky = await LoadSprite(data.SulkyAddress);
+                skin.Sprite_Idle = await _spriteLoader.Load(data.IdleAddress);
+                skin.Sprite_Blink = await _spriteLoader.Load(data.BlinkAddress);
+                skin.Sprite_Happy = await _spriteLoader.Load(data.HappyAddress);
+                skin.Sprite_Sad = await _spriteLoader.Load(data.SadAddress);
+                skin.Sprite_Sulky = await _spriteLoader.Load(data.SulkyAddress);
                 if (token.IsCancellationRequested)
                     return;
 
@@ -130,31 +122,6 @@ namespace MyChocolate
             {
                 PlayWalk();
             }
-        }
-
-        private async UniTask<Sprite> LoadSprite(string address)
-        {
-            var token = destroyCancellationToken;
-            if (token.IsCancellationRequested)
-                return null;
-
-            ResourceManager resources = _resources;
-            Sprite sprite = await resources.LoadAsset<Sprite>(address);
-            if (!sprite)
-                return null;
-
-            // 불러오는 동안 화면이 사라졌으면 OnDestroy가 이미 지나갔으므로 바로 반환한다.
-            if (token.IsCancellationRequested)
-            {
-                if (resources)
-                {
-                    resources.Release(address);
-                }
-                return null;
-            }
-
-            _loadedAddresses.Add(address);
-            return sprite;
         }
 
         private void PlayWalk()

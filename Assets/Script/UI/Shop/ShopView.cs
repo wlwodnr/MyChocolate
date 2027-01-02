@@ -101,7 +101,7 @@ namespace MyChocolate
 
         private void OnClickNext()
         {
-            _service.CallNextCustomer();
+            GameServiceManager.Instance.TurnService.CallNextCustomer();
         }
 
         private void OnChangeDay(object sender, PropertyChangedEventArgs args)
