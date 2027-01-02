@@ -8,11 +8,9 @@ using UnityEngine.UI;
 namespace MyChocolate
 {
     // 클릭한 재료는 제자리에 두고, 같은 그림의 Image_Flying만 멜란저로 보낸다.
+    // 결제, 투입, 환불은 TradeManager가 처리하고 여기에서는 클릭, 도착, 중단한 순간만 알린다.
     public sealed class MelangerIngredient : MonoBehaviour
     {
-        // 화면의 도트 한 칸 크기. 움직이는 동안에도 배경과 같은 격자에 맞춘다.
-        private const float PixelSize = 4f;
-
         [SerializeField] private UIButton Button_Ingredient;
         [SerializeField] private Image Image_Icon;
         [SerializeField] private Image Image_Flying;
@@ -28,14 +26,14 @@ namespace MyChocolate
         [SerializeField] private float _jumpTime = 0.6f;
         [SerializeField] private float _sinkTime = 0.35f;
 
+        private readonly SpriteLoader _spriteLoader = new SpriteLoader();
         private MelangerService _service;
-        private ResourceManager _resources;
-        private string _iconAddress;
         private MoneyService _moneyService;
+        private TradeManager _tradeManager;
         private IngredientData _data;
         private Sequence _motion;
 
-        /// <summary>재료를 기록할 서비스와 값을 치를 서비스를 연결한다. 해금하지 않은 재료는 가격표까지 함께 숨긴다.</summary>
+        /// <summary>살 수 있는지를 다시 확인할 때 쓰는 멜란저와 재화의 서비스를 연결한다. 해금하지 않은 재료는 가격표까지 함께 숨긴다.</summary>
         public void Init(MelangerService service, MoneyService moneyService)
         {
             // 다시 보이면 OnEnable이 먼저 구독하므로, 숨김 여부를 정한 뒤 구독을 새로 연결한다.
@@ -43,6 +41,7 @@ namespace MyChocolate
             UnBind();
             _service = service;
             _moneyService = moneyService;
+            _tradeManager = TradeManager.Instance;
             if (isActiveAndEnabled)
             {
                 Bind();
@@ -74,18 +73,15 @@ namespace MyChocolate
                 return;
             }
 
-            // 멜란저에 닿기 전에 화면이 닫히면 재료가 들어가지 않으므로 값을 돌려준다.
+            // 멜란저에 닿기 전에 화면이 닫히면 재료가 들어가지 않는다.
             _motion.Kill();
             EndMotion();
-            _moneyService.EarnMoney(_data.Price);
+            _tradeManager.RefundIngredient(_data);
         }
 
         private void OnDestroy()
         {
-            if (_resources && _iconAddress != null)
-            {
-                _resources.Release(_iconAddress);
-            }
+            _spriteLoader.ReleaseAll();
         }
 
         private void Bind()
@@ -109,7 +105,6 @@ namespace MyChocolate
 
         private async UniTask LoadIcon()
         {
-            var token = destroyCancellationToken;
             IngredientData data = GameDataManager.Instance.GetData<IngredientData>(_ingredientId);
             if (data == null)
             {
@@ -117,24 +112,12 @@ namespace MyChocolate
                 return;
             }
 
-            ResourceManager resources = ResourceManager.Instance;
-            Sprite icon = await resources.LoadAsset<Sprite>(data.IconAddress);
+            Sprite icon = await _spriteLoader.Load(data.IconAddress);
             if (!icon)
             {
                 return;
             }
 
-            if (token.IsCancellationRequested)
-            {
-                if (resources)
-                {
-                    resources.Release(data.IconAddress);
-                }
-                return;
-            }
-
-            _resources = resources;
-            _iconAddress = data.IconAddress;
             Image_Icon.sprite = icon;
             Image_Flying.sprite = icon;
             Image_Icon.enabled = true;
@@ -158,7 +141,7 @@ namespace MyChocolate
                 return;
             }
 
-            bool canBuy = _service.CanBuyIngredient(_data);
+            bool canBuy = _tradeManager.CanBuyIngredient(_data);
             Image_Icon.material = canBuy && _motion == null ? Material_Interact : null;
             Text_Price.text = _data.Price.ToString();
             Text_Price.color = canBuy ? _priceColor : _lackColor;
@@ -166,7 +149,7 @@ namespace MyChocolate
 
         private void OnClickIngredient()
         {
-            if (_data == null || _motion != null || !_service.BuyIngredient(_data))
+            if (_data == null || _motion != null || !_tradeManager.BuyIngredient(_data))
             {
                 return;
             }
@@ -196,21 +179,23 @@ namespace MyChocolate
         private void EnterBowl()
         {
             Image_Flying.transform.SetParent(Transform_Bowl, true);
+
+            if (SoundManager.Instance != null)
+            {
+                SoundManager.Instance.PlayIngredientDrop(_data.Id);
+            }
         }
 
         private void SnapToPixel()
         {
-            Vector3 position = Image_Flying.transform.localPosition;
-            position.x = Mathf.Round(position.x / PixelSize) * PixelSize;
-            position.y = Mathf.Round(position.y / PixelSize) * PixelSize;
-            Image_Flying.transform.localPosition = position;
+            PixelGrid.Snap(Image_Flying.transform);
         }
 
         private void AddToMelanger()
         {
             EndMotion();
             UpdateView();
-            _service.AddIngredient(_ingredientId);
+            _tradeManager.PutIngredient(_data);
         }
 
         private void EndMotion()

@@ -20,9 +20,6 @@ namespace MyChocolate
             public Sprite Sprite_Drop;
         }
 
-        // 화면의 도트 한 칸 크기. 움직이는 동안에도 배경과 같은 격자에 맞춘다.
-        private const float PixelSize = 4f;
-
         [SerializeField] private UIButton Button_Mold;
         [SerializeField] private Image Image_Mold;
         [SerializeField] private Image Image_Drop;
@@ -46,8 +43,7 @@ namespace MyChocolate
         [SerializeField] private float _shineTime = 0.6f;
 
         private readonly Dictionary<string, ChocolateSkin> _skins = new Dictionary<string, ChocolateSkin>();
-        private readonly List<string> _loadedAddresses = new List<string>();
-        private ResourceManager _resources;
+        private readonly SpriteLoader _spriteLoader = new SpriteLoader();
         private bool _isLoaded;
         private MelangerViewModel _melangerViewModel;
         private ChocolateService _service;
@@ -91,6 +87,10 @@ namespace MyChocolate
         private void OnDisable()
         {
             UnBind();
+            if (_motion != null && SoundManager.Instance != null)
+            {
+                SoundManager.Instance.StopChocolatePour();
+            }
             _motion.Kill();
             _motion = null;
             Image_Drop.enabled = false;
@@ -101,25 +101,18 @@ namespace MyChocolate
 
         private void OnDestroy()
         {
-            if (!_resources)
-                return;
-
-            foreach (string address in _loadedAddresses)
-            {
-                _resources.Release(address);
-            }
+            _spriteLoader.ReleaseAll();
         }
 
         private async UniTask LoadSkins()
         {
             var token = destroyCancellationToken;
-            _resources = ResourceManager.Instance;
             foreach (ChocolateData data in GameDataManager.Instance.GetAllData<ChocolateData>())
             {
                 ChocolateSkin skin = new ChocolateSkin();
-                skin.Sprite_Bar = await LoadSprite(data.BarAddress);
-                skin.Sprite_Mold = await LoadSprite(data.MoldAddress);
-                skin.Sprite_Drop = await LoadSprite(data.DropAddress);
+                skin.Sprite_Bar = await _spriteLoader.Load(data.BarAddress);
+                skin.Sprite_Mold = await _spriteLoader.Load(data.MoldAddress);
+                skin.Sprite_Drop = await _spriteLoader.Load(data.DropAddress);
                 if (token.IsCancellationRequested)
                     return;
 
@@ -131,31 +124,6 @@ namespace MyChocolate
             {
                 UpdateView();
             }
-        }
-
-        private async UniTask<Sprite> LoadSprite(string address)
-        {
-            var token = destroyCancellationToken;
-            if (token.IsCancellationRequested)
-                return null;
-
-            ResourceManager resources = _resources;
-            Sprite sprite = await resources.LoadAsset<Sprite>(address);
-            if (!sprite)
-                return null;
-
-            // 불러오는 동안 화면이 사라졌으면 OnDestroy가 이미 지나갔으므로 바로 반환한다.
-            if (token.IsCancellationRequested)
-            {
-                if (resources)
-                {
-                    resources.Release(address);
-                }
-                return null;
-            }
-
-            _loadedAddresses.Add(address);
-            return sprite;
         }
 
         private void Bind()
@@ -215,6 +183,7 @@ namespace MyChocolate
             Image_Flying.transform.localPosition = moldPosition;
 
             _motion = DOTween.Sequence();
+            _motion.OnStart(PlayPourSound);
             _motion.Append(Image_Drop.transform.DOLocalJump(moldPosition, _pourHeight, 1, _pourTime).SetEase(Ease.Linear));
             _motion.AppendCallback(FillMold);
             _motion.AppendInterval(_hardenTime);
@@ -222,6 +191,14 @@ namespace MyChocolate
             _motion.Append(Image_Flying.transform.DOLocalJump(slotPosition, _popHeight, 1, _popTime).SetEase(Ease.Linear));
             _motion.OnUpdate(SnapToPixel);
             _motion.OnComplete(EndMotion);
+        }
+
+        private void PlayPourSound()
+        {
+            if (SoundManager.Instance != null)
+            {
+                SoundManager.Instance.PlayChocolatePour();
+            }
         }
 
         private void FillMold()
@@ -238,16 +215,8 @@ namespace MyChocolate
 
         private void SnapToPixel()
         {
-            SnapToPixel(Image_Drop.transform);
-            SnapToPixel(Image_Flying.transform);
-        }
-
-        private void SnapToPixel(Transform target)
-        {
-            Vector3 position = target.localPosition;
-            position.x = Mathf.Round(position.x / PixelSize) * PixelSize;
-            position.y = Mathf.Round(position.y / PixelSize) * PixelSize;
-            target.localPosition = position;
+            PixelGrid.Snap(Image_Drop.transform);
+            PixelGrid.Snap(Image_Flying.transform);
         }
 
         private void EndMotion()

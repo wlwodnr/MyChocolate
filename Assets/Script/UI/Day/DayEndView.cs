@@ -14,12 +14,12 @@ namespace MyChocolate
         [SerializeField] private TextMeshProUGUI Text_Cost;
         [SerializeField] private TextMeshProUGUI Text_Recipe;
 
-        private OrderService _orderService;
+        private TurnService _turnService;
 
         /// <summary>오늘의 결과를 보여 준다. 영업을 마칠 때마다 호출한다.</summary>
-        public void Init(DayViewModel viewModel, OrderService orderService, RecipeService recipeService, MoneyService moneyService)
+        public void Init(DayViewModel viewModel, TurnService turnService, RecipeService recipeService, MoneyService moneyService)
         {
-            _orderService = orderService;
+            _turnService = turnService;
             // 지금 재화는 시작 재화에 판매 금액을 더하고 재료비를 뺀 값이다.
             int cost = viewModel.StartMoney + viewModel.SalesMoney - moneyService.ViewModel.Money;
             Text_Title.text = viewModel.Day + "일차 영업 종료";
@@ -41,12 +41,14 @@ namespace MyChocolate
 
         private void OnClickNextDay()
         {
-            if (_orderService == null || !_orderService.StartNextDay())
+            if (_turnService == null || !_turnService.StartActivity())
             {
                 return;
             }
 
             UIManager.Instance.CloseUI(UIRootType.PopupUI, UIType.DayEndView);
+            // 영업 후 활동 화면이 아직 없어 바로 다음 날로 넘어간다. 화면을 만들면 여기에서 열고, 활동을 마칠 때 StartNextDay를 호출한다.
+            _turnService.StartNextDay();
         }
 
         private void UpdateRecipe(List<ChocolateData> recipes)

@@ -113,7 +113,7 @@ public static class UIManagerExtension
     }
 
     /// <summary>영업을 마친 뒤 오늘의 결과를 연다. 다음 날을 시작하면 닫힌다.</summary>
-    public static async UniTask OpenDayEndUI(this UIManager manager, DayViewModel viewModel, OrderService orderService, RecipeService recipeService, MoneyService moneyService)
+    public static async UniTask OpenDayEndUI(this UIManager manager, DayViewModel viewModel, TurnService turnService, RecipeService recipeService, MoneyService moneyService)
     {
         var token = manager.destroyCancellationToken;
         DayEndView view = await manager.OpenUI(UIRootType.PopupUI, UIType.DayEndView) as DayEndView;
@@ -122,7 +122,7 @@ public static class UIManagerExtension
             return;
         }
 
-        view.Init(viewModel, orderService, recipeService, moneyService);
+        view.Init(viewModel, turnService, recipeService, moneyService);
     }
 
     /// <summary>작업실을 닫고 계산대로 이동한다. 만든 초콜릿이 있으면 기다리던 손님에게 건넨다.</summary>
