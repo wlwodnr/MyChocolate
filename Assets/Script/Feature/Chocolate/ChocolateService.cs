@@ -48,16 +48,17 @@ namespace MyChocolate
             return ViewModel.AddChocolate(chocolateId);
         }
 
+        /// <summary>가장 최근에 만든 초콜릿의 Id를 꺼내지 않고 확인한다. 만든 초콜릿이 없으면 null이다.</summary>
+        public string GetLastChocolateId()
+        {
+            int count = ViewModel.Chocolates.Count;
+            return count > 0 ? ViewModel.Chocolates[count - 1] : null;
+        }
+
         /// <summary>가장 최근에 만든 초콜릿을 꺼내 Id를 반환한다. 만든 초콜릿이 없으면 null이다.</summary>
         public string TakeChocolate()
         {
-            int count = ViewModel.Chocolates.Count;
-            if (count == 0)
-            {
-                return null;
-            }
-
-            string chocolateId = ViewModel.Chocolates[count - 1];
+            string chocolateId = GetLastChocolateId();
             ViewModel.RemoveLastChocolate();
             return chocolateId;
         }

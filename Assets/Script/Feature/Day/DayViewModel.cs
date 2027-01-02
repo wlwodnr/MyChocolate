@@ -17,9 +17,9 @@ namespace MyChocolate
         /// <summary>영업을 시작한 뒤 지난 시간(초).</summary>
         public int PassedSeconds => Mathf.CeilToInt(_model.OpenTime) - RemainSeconds;
         /// <summary>오늘 영업이 얼마나 지났는지 0부터 1까지로 나타낸 값.</summary>
-        public float Progress => _model.OpenTime > 0f ? 1f - _model.RemainTime / _model.OpenTime : 0f;
+        public float Progress => IsTimeOver ? 1f : _model.OpenTime > 0f ? 1f - _model.RemainTime / _model.OpenTime : 0f;
         /// <summary>영업시간이 끝나 새 손님을 받지 않는지 여부.</summary>
-        public bool IsTimeOver => State == DayState.LastOrder || State == DayState.Closed;
+        public bool IsTimeOver => State == DayState.LastOrder || State == DayState.Closed || State == DayState.Activity;
         public int StartMoney => _model.StartMoney;
         public int CustomerCount => _model.CustomerCount;
         public int SalesMoney => _model.SalesMoney;
@@ -29,15 +29,22 @@ namespace MyChocolate
             _model = model;
         }
 
-        internal bool LoadDay(int day)
+        internal bool LoadDay(SaveData data)
         {
-            if (day < DayModel.StartDay || State != DayState.Ready)
+            if (data.Day < DayModel.StartDay || State != DayState.Ready)
             {
                 return false;
             }
 
-            _model.Day = day;
+            _model.Day = data.Day;
+            _model.StartMoney = data.StartMoney;
+            _model.CustomerCount = data.CustomerCount;
+            _model.SalesMoney = data.SalesMoney;
             OnPropertyChanged(nameof(Day));
+            if (data.IsClosed)
+            {
+                ChangeState(DayState.Closed);
+            }
             return true;
         }
 
@@ -89,7 +96,7 @@ namespace MyChocolate
 
         internal bool MoveToNextDay()
         {
-            if (State != DayState.Closed)
+            if (State != DayState.Activity)
             {
                 return false;
             }

@@ -1011,6 +1011,7 @@ GameObject:
   - component: {fileID: 746072410950110013}
   - component: {fileID: 746072410950110023}
   - component: {fileID: 746072410950110033}
+  - component: {fileID: 746072410950110043}
   - component: {fileID: 746072410950110004}
   m_Layer: 0
   m_Name: SoundManager
@@ -1085,6 +1086,8 @@ MonoBehaviour:
   AudioSource_Butter: {fileID: 746072410950110033}
   _butterSoundId: ButterDrop
   _butterIngredientId: CocoaButter
+  AudioSource_Pour: {fileID: 746072410950110043}
+  _pourSoundId: ChocolatePour
 --- !u!82 &746072410950110013
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1140,6 +1143,33 @@ AudioSource:
   BypassListenerEffects: 0
   BypassReverbZones: 0
 --- !u!82 &746072410950110033
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 746072410950110001}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 0
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+--- !u!82 &746072410950110043
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
