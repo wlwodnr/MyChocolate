@@ -10,6 +10,7 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
     public OrderService OrderService { get; private set; }
     public RecipeService RecipeService { get; private set; }
     public DayService DayService { get; private set; }
+    public TurnService TurnService { get; private set; }
 
     protected override void Awake()
     {
@@ -25,6 +26,7 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
         InitMelangerService();
         InitChocolateService();
         InitOrderService();
+        InitTurnService();
     }
 
     private void InitDayService()
@@ -45,7 +47,7 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
         MelangerModel melangerModel = new MelangerModel();
         MelangerViewModel melangerViewModel = new MelangerViewModel(melangerModel);
 
-        MelangerService = new MelangerService(melangerViewModel, MoneyService, RecipeService);
+        MelangerService = new MelangerService(melangerViewModel, RecipeService);
     }
 
     private void InitChocolateService()
@@ -64,11 +66,16 @@ public class GameServiceManager : SingletonBase<GameServiceManager>
         MoneyService = new MoneyService(moneyViewModel);
     }
 
+    private void InitTurnService()
+    {
+        TurnService = new TurnService(DayService, OrderService);
+    }
+
     private void InitOrderService()
     {
         OrderModel orderModel = new OrderModel();
         OrderViewModel orderViewModel = new OrderViewModel(orderModel);
 
-        OrderService = new OrderService(orderViewModel, ChocolateService, MoneyService, RecipeService, DayService);
+        OrderService = new OrderService(orderViewModel, ChocolateService, RecipeService);
     }
 }

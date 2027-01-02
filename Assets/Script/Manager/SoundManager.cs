@@ -19,12 +19,16 @@ public sealed class SoundManager : SingletonBase<SoundManager>
     [SerializeField] private string _butterSoundId;
     [SerializeField] private string _butterIngredientId;
 
+    [SerializeField] private AudioSource AudioSource_Pour;
+    [SerializeField] private string _pourSoundId;
+
     private MelangerViewModel _melanger;
     private ResourceManager _resources;
     private string _melangerAddress;
     private string _ingredientAddress;
     private string _powderAddress;
     private string _butterAddress;
+    private string _pourAddress;
 
     private void Start()
     {
@@ -37,6 +41,7 @@ public sealed class SoundManager : SingletonBase<SoundManager>
         LoadSound(_ingredientSoundId, AudioSource_Ingredient).Forget();
         LoadSound(_powderSoundId, AudioSource_Powder).Forget();
         LoadSound(_butterSoundId, AudioSource_Butter).Forget();
+        LoadSound(_pourSoundId, AudioSource_Pour).Forget();
     }
 
     /// <summary>재료가 그릇에 닿을 때 한 번 재생한다. 연속 투입해도 앞 소리를 끊지 않는다.</summary>
@@ -81,6 +86,25 @@ public sealed class SoundManager : SingletonBase<SoundManager>
         {
             AudioSource_Butter.volume = value;
         }
+        else if (id == _pourSoundId)
+        {
+            AudioSource_Pour.volume = value;
+        }
+    }
+
+    /// <summary>초콜릿 방울이 출발할 때 몰드에 붓는 소리를 한 번 재생한다.</summary>
+    public void PlayChocolatePour()
+    {
+        if (isActiveAndEnabled && AudioSource_Pour.clip != null)
+        {
+            AudioSource_Pour.Play();
+        }
+    }
+
+    /// <summary>붓는 도중 화면이 닫히면 남은 소리를 멈춘다.</summary>
+    public void StopChocolatePour()
+    {
+        AudioSource_Pour.Stop();
     }
 
     private async UniTask LoadSound(string id, AudioSource source)
@@ -130,6 +154,12 @@ public sealed class SoundManager : SingletonBase<SoundManager>
             return;
         }
 
+        if (source == AudioSource_Pour)
+        {
+            _pourAddress = address;
+            return;
+        }
+
         _melangerAddress = address;
         if (isActiveAndEnabled)
         {
@@ -157,6 +187,7 @@ public sealed class SoundManager : SingletonBase<SoundManager>
         AudioSource_Ingredient.Stop();
         AudioSource_Powder.Stop();
         AudioSource_Butter.Stop();
+        StopChocolatePour();
     }
 
     private void Bind()
@@ -195,6 +226,7 @@ public sealed class SoundManager : SingletonBase<SoundManager>
             _resources.Release(_ingredientAddress);
             _resources.Release(_powderAddress);
             _resources.Release(_butterAddress);
+            _resources.Release(_pourAddress);
         }
 
         base.OnDestroy();
