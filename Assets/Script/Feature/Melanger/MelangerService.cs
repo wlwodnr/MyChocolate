@@ -4,15 +4,13 @@ namespace MyChocolate
 {
     public sealed class MelangerService
     {
-        private readonly MoneyService _moneyService;
         private readonly RecipeService _recipeService;
 
         public MelangerViewModel ViewModel { get; }
 
-        public MelangerService(MelangerViewModel viewModel, MoneyService moneyService, RecipeService recipeService)
+        public MelangerService(MelangerViewModel viewModel, RecipeService recipeService)
         {
             ViewModel = viewModel;
-            _moneyService = moneyService;
             _recipeService = recipeService;
         }
 
@@ -57,45 +55,6 @@ namespace MyChocolate
         public bool IsUnlockedIngredient(string ingredientId)
         {
             return _recipeService.IsUnlockedIngredient(ingredientId);
-        }
-
-        /// <summary>재료를 살 수 있는지 확인한다. 해금하지 않은 재료는 살 수 없다. 사고 나서 초콜릿 하나를 완성할 재화가 남지 않으면 살 수 없다.</summary>
-        public bool CanBuyIngredient(IngredientData data)
-        {
-            if (!IsUnlockedIngredient(data.Id) || !_moneyService.CanSpendMoney(data.Price))
-            {
-                return false;
-            }
-
-            // 넣은 재료는 되돌릴 수 없으므로, 모자란 개수를 가장 싼 재료로 채울 재화는 남겨 둔다.
-            int lackAmount = ChocolateService.MinIngredientAmount - ViewModel.TotalAmount - 1;
-            if (lackAmount <= 0)
-            {
-                return true;
-            }
-
-            return _moneyService.CanSpendMoney(data.Price + lackAmount * GetCheapestPrice());
-        }
-
-        /// <summary>재료 하나의 값을 치른다. 살 수 없으면 false를 반환한다.</summary>
-        public bool BuyIngredient(IngredientData data)
-        {
-            return CanBuyIngredient(data) && _moneyService.SpendMoney(data.Price);
-        }
-
-        private int GetCheapestPrice()
-        {
-            int cheapest = int.MaxValue;
-            foreach (IngredientData data in GameDataManager.Instance.GetAllData<IngredientData>())
-            {
-                // 가격이 없거나 해금하지 않은 재료는 작업실에서 팔지 않는다.
-                if (data.Price > 0 && data.Price < cheapest && IsUnlockedIngredient(data.Id))
-                {
-                    cheapest = data.Price;
-                }
-            }
-
-            return cheapest;
         }
     }
 }
